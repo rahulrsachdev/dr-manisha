@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dental Veneers in Science City, Ahmedabad | Dr Manisha's Dental Clinic</title>
+    <meta name="description" content="Transform your smile with our cosmetic dental veneers or as they call it smile designing in Science City, Ahmedabad. Achieve a stunning smile makeover with natural-looking veneers. Book your consultation today.">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Initial Loader -->
+    <div class="loader">
+      <div class="loader-icon">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"></path>
+          <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+          <line x1="9" y1="9" x2="9.01" y2="9"></line>
+          <line x1="15" y1="9" x2="15.01" y2="9"></line>
+        </svg>
+      </div>
+      <div class="loader-text">Preparing your smile...</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="site-nav">
+      <a href="index.html" class="logo" data-cursor="hover">
+        <img src="Assets/Dr Manisha's Logo-01.png" alt="Dr. Manisha Logo" />
+      </a>
+      <button class="menu-btn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="desktop-nav">
+        <button
+          class="dark-mode-toggle"
+          style="
+            background: none;
+            border: none;
+            color: var(--text-main);
+            cursor: pointer;
+            font-size: 1.2rem;
+          "
+          aria-label="Toggle Dark Mode"
+        >
+          🌓
+        </button>
+        <a
+          href="index.html"
+          class="desktop-link"
+          data-cursor="hover"
+          
+          >Home</a
+        >
+        <a href="about.html" class="desktop-link" data-cursor="hover">About</a>
+        <div class="dropdown">
+          <a href="services.html" class="desktop-link dropdown-link" data-cursor="hover" style="border-bottom: 1px solid var(--text-main);">
+            Services <i data-lucide="chevron-down"></i>
+          </a>
+          <div class="dropdown-content">
+            <a href="teeth-whitening.html"><i data-lucide="sparkles"></i> Teeth Whitening</a>
+            <a href="root-canal.html"><i data-lucide="activity"></i> Root Canal</a>
+            <a href="tooth-extraction.html"><i data-lucide="scissors"></i> Tooth Extraction</a>
+            <a href="teeth-cleaning.html"><i data-lucide="droplets"></i> Teeth Cleaning</a>
+            <a href="gum-disease-treatment.html"><i data-lucide="shield"></i> Gum Disease</a>
+            <a href="teeth-filling.html"><i data-lucide="pen-tool"></i> Teeth Filling</a>
+            <a href="dental-crown-and-bridge.html"><i data-lucide="layers"></i> Crowns & Bridges</a>
+            <a href="dental-implants.html"><i data-lucide="anchor"></i> Dental Implants</a>
+            <a href="denture-treatment.html"><i data-lucide="smile"></i> Denture Treatment</a>
+            <a href="full-mouth-rehabilitation.html"><i data-lucide="refresh-cw"></i> Full Mouth Rehab</a>
+            <a href="dental-veneers.html"><i data-lucide="image"></i> Dental Veneers</a>
+            <a href="smile-makeover.html"><i data-lucide="star"></i> Smile Makeover</a>
+            <a href="clear-braces.html"><i data-lucide="circle"></i> Clear Braces</a>
+            <a href="braces-treatment.html"><i data-lucide="grid"></i> Braces Treatment</a>
+            <a href="pediatric-dentistry.html"><i data-lucide="baby"></i> Pediatric Dentistry</a>
+          </div>
+        </div>
+        <a href="dental-tourism.html" class="desktop-link" data-cursor="hover"
+          >Dental Tourism</a
+        >
+        <a
+          href="contact.html"
+          class="desktop-link"
+          data-cursor="hover"
+          style="
+            border: 1px solid var(--text-main);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+          "
+          >Contact us</a
+        >
+      </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <!-- Page Hero -->
+    <header class="page-hero" style="padding: clamp(10rem, 15vw, 12rem) 0 clamp(3rem, 5vw, 5rem) 0; background: var(--bg-color); text-align: center; border-bottom: 1px solid rgba(128,128,128,0.1);">
+        <div class="container" style="max-width: 800px; margin: 0 auto;">
+            <div style="display: inline-flex; align-items: center; justify-content: center; gap: 1rem; margin-bottom: 1.5rem;">
+                <div class="animate-icon-float" style="width: 40px; height: 40px; color: var(--accent); display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="image" style="width: 100%; height: 100%;"></i>
+                </div>
+                <h1 class="page-title" style="font-size: clamp(2rem, 5vw, 3.5rem); color: var(--heading-color); margin: 0; line-height: 1.2;">Reveal Your Most Confident Smile with Dental Veneers in Science City</h1>
+            </div>
+            <p style="color: var(--text-muted); font-size: clamp(1.1rem, 2vw, 1.3rem); line-height: 1.6; margin: 0;">
+                Personalized Smile Makeover Solutions in Ahmedabad
+            </p>
+        </div>
+    </header>
+
+    <!-- Content Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div  style="font-size: 1.1rem; line-height: 1.8; opacity: 0.9; max-width: 800px; margin: 0 auto;">
+            <p style="margin-bottom: 2rem;">Do you find yourself hiding your smile in photos or feeling conscious of stained, chipped, or slightly crooked teeth? We understand how these small imperfections can affect your confidence in everyday moments. You deserve to smile freely, and we are here to help make that happen.</p>
+            <p style="margin-bottom: 2rem;">At Dr. Manisha's Multispeciality Dental Clinic, our Dental Veneers in Science City offer a gentle and transformative path to the smile you've always envisioned. These thin, custom-crafted shells are designed to cover the front surface of your teeth, creating a radiant, symmetrical, and natural-looking appearance. This is more than a procedure—it's a personalized Smile Makeover that reflects the best version of you.</p>
+            
+            <h2  style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 1.5rem; margin-top: 3rem;">Experience the difference with our veneers:</h2>
+            <ul style="margin-bottom: 2rem; padding-left: 1.5rem;">
+                <li ><strong>A Natural, Radiant Look:</strong> Our veneers are designed to mimic the light-reflecting properties of natural tooth enamel.</li>
+                <li ><strong>A Tailored Approach:</strong> We shape and shade each veneer to complement your unique facial features and smile goals.</li>
+                <li ><strong>Minimally Invasive Process:</strong> We preserve your natural tooth structure while creating beautiful changes.</li>
+                <li ><strong>Long-Lasting Beauty:</strong> With proper care, your new smile can remain vibrant for years.</li>
+            </ul>
+
+            <h2  style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 1.5rem; margin-top: 3rem;">A Solution for a Flawless, Yet Natural-Looking Smile</h2>
+            <p style="margin-bottom: 1.5rem;">Cosmetic Dental Veneers are an excellent choice for addressing multiple concerns at once. They are crafted from high-quality porcelain, a material known for its strength and stain-resistant qualities, ensuring your smile stays bright.</p>
+            <p style="margin-bottom: 1rem;">This treatment can beautifully correct:</p>
+            <ul style="margin-bottom: 2rem; padding-left: 1.5rem;">
+                <li >Teeth that are stained or discolored</li>
+                <li >Chips, cracks, or uneven wear</li>
+                <li >Gaps between teeth</li>
+                <li >Teeth that are slightly misaligned or irregular in shape</li>
+            </ul>
+            
+            <h2  style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 1.5rem; margin-top: 3rem;">Your Journey to a New Smile: Clear and Comfortable</h2>
+            <p style="margin-bottom: 1.5rem;">We guide you through every step with care, ensuring you feel informed and at ease.</p>
+            
+            <div style="margin-top: 2rem;">
+                <h3  style="font-size: 1.5rem; margin-bottom: 1rem;">Step 1: Your Smile Vision</h3>
+                <p style="margin-bottom: 2rem;">We begin with a conversation about your hopes for your smile. Using digital imaging, we can show you a preview of your potential new smile, allowing us to plan together.</p>
+                
+                <h3  style="font-size: 1.5rem; margin-bottom: 1rem;">Step 2: Gentle Preparation</h3>
+                <p style="margin-bottom: 2rem;">A very thin layer of enamel is gently removed from the tooth surface to make space for the veneer. This ensures a seamless fit and a natural result.</p>
+                
+                <h3  style="font-size: 1.5rem; margin-bottom: 1rem;">Step 3: Custom Design and Creation</h3>
+                <p style="margin-bottom: 2rem;">We take an precise impression of your teeth and help you select the perfect shade. Your veneers are then crafted by skilled technicians to match your specifications.</p>
+                
+                <h3  style="font-size: 1.5rem; margin-bottom: 1rem;">Step 4: The Final Reveal</h3>
+                <p style="margin-bottom: 2rem;">Once your custom veneers are ready, we carefully bond them to your teeth. We check your bite and make any minor adjustments, ensuring your new smile feels as perfect as it looks.</p>
+            </div>
+
+            <h2  style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 1.5rem; margin-top: 3rem;">The Gift of a Confident Smile</h2>
+            <p style="margin-bottom: 1.5rem;">Choosing dental veneers is an investment in your confidence and well-being.</p>
+            <ul style="margin-bottom: 2rem; padding-left: 1.5rem;">
+                <li ><strong>Instant Transformation:</strong> See a dramatic improvement in your smile in just a few visits.</li>
+                <li ><strong>Stain-Resistant Shine:</strong> Porcelain veneers resist stains from coffee, tea, and other foods.</li>
+                <li ><strong>Improved Self-Esteem:</strong> Feel confident in personal and professional interactions.</li>
+                <li ><strong>Durable and Strong:</strong> Your veneers are built to withstand the normal forces of biting and chewing.</li>
+            </ul>
+
+            <!-- FAQ Section -->
+            <div style="margin-top: 4rem; padding: 3rem; background-color: var(--bg-color); border-radius: 20px;">
+                <h2  style="font-family: var(--font-serif); font-size: 2.5rem; margin-bottom: 2rem;">Frequently Asked Questions</h2>
+                
+                <div  style="margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--text-main);">Q1: Is the veneer process painful?</h3>
+                    <p style="opacity: 0.8;">The process involves very little discomfort. We may use a local anesthetic to ensure you are completely comfortable during the tooth preparation stage. Most patients find the experience straightforward.</p>
+                </div>
+                
+                <div  style="margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--text-main);">Q2: How long do dental veneers last?</h3>
+                    <p style="opacity: 0.8;">With good oral hygiene and regular dental check-ups, porcelain veneers can last for many years, often 10 to 15 years or more. Avoiding habits like biting on hard objects will help protect them.</p>
+                </div>
+                
+                <div  style="margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--text-main);">Q3: Can veneers stain like natural teeth?</h3>
+                    <p style="opacity: 0.8;">Porcelain veneers are highly resistant to stains from coffee, tea, and even smoking. However, it's still good practice to maintain regular cleaning to keep the surrounding natural teeth and gums healthy.</p>
+                </div>
+
+                <div  style="margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--text-main);">Q4: How do I care for my new veneers?</h3>
+                    <p style="opacity: 0.8;">They require the same care as your natural teeth. Regular brushing with a non-abrasive toothpaste, flossing, and dental visits are all that is needed to maintain your new smile.</p>
+                </div>
+
+                <div  style="margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--text-main);">Q5: Are veneers right for everyone?</h3>
+                    <p style="opacity: 0.8;">Veneers are a great solution for many, but they require healthy teeth and gums as a foundation. During your consultation, we'll ensure they are the best choice for your specific dental health and goals.</p>
+                </div>
+            </div>
+
+            <div  style="margin-top: 4rem; text-align: center; padding: 4rem; background: linear-gradient(135deg, var(--accent) 0%, var(--dark-navy) 100%); color: #ffffff; border-radius: 30px;">
+                <h2 style="font-size: clamp(2rem, 4vw, 2.5rem); font-weight: 700; margin-bottom: 1.5rem;">Ready to Embrace a Smile You Love?</h2>
+                <p style="font-size: 1.2rem; opacity: 0.9; margin-bottom: 2.5rem;">Let us help you discover how our Cosmetic Dental Veneers can create the beautiful, natural-looking smile you deserve.</p>
+                <a href="contact.html" class="cta-button" style="background: white; color: var(--dark-navy); padding: 1.2rem 3rem; font-size: 1.1rem;">Book a Consultation</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="index.html" class="footer-logo" data-cursor="hover">
+              <img src="Assets/Dr Manisha's Logo-01.png" alt="Dr. Manisha Logo" />
+            </a>
+          </div>
+          <div class="footer-col">
+            <p style="opacity: 0.7; margin-bottom: 1rem; font-weight: 600;">Address</p>
+            <p style="line-height: 1.6; text-transform: none;">FF/14, Maurya Times Square,<br />Science City Rd, opp. R K Royal,<br />above Kalupur Commercial Bank,<br />Sola, Ahmedabad, Gujarat 380060</p>
+          </div>
+          <div class="footer-col">
+            <p style="opacity: 0.7; margin-bottom: 1rem; font-weight: 600;">Quick Links</p>
+            <div class="footer-links">
+              <a href="index.html" data-cursor="hover">Home</a>
+              <a href="about.html" data-cursor="hover">About</a>
+              <a href="services.html" data-cursor="hover">Services</a>
+              <a href="dental-tourism.html" data-cursor="hover">Dental Tourism</a>
+              <a href="contact.html" data-cursor="hover">Contact us</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <p style="opacity: 0.7; margin-bottom: 1.5rem; font-weight: 600;">Connect</p>
+            <div class="footer-social-icons">
+              <a href="https://wa.me/918208480710" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-cursor="hover" title="WhatsApp">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+              </a>
+              <a href="https://www.instagram.com/drmanishasdental/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-cursor="hover" title="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/dr-manisha-vasvani-60b9161b2" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-cursor="hover" title="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <p style="opacity: 0.7; margin-bottom: 1rem; font-weight: 600;">Legal</p>
+            <div class="footer-links">
+              <a href="privacy-policy.html" data-cursor="hover">Privacy Policy</a>
+              <span style="opacity: 0.7; margin-top: 1rem; display: block;">&copy; 2026 Dr. Manisha</span>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+    <script src="webgl.js"></script>
+</body>
+</html>

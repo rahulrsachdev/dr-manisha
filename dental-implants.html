@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dental Implants in Science City, Ahmedabad | Dr Manisha's Dental Clinic</title>
+    <meta name="description" content="Looking for permanent teeth replacement? Dr Manisha's Multispecialty Dental Clinic in Science City offers dental implants, single tooth implants, and full mouth solutions. Restore your smile confidently. Book a consultation!">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Initial Loader -->
+    <div class="loader">
+      <div class="loader-icon">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"></path>
+          <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+          <line x1="9" y1="9" x2="9.01" y2="9"></line>
+          <line x1="15" y1="9" x2="15.01" y2="9"></line>
+        </svg>
+      </div>
+      <div class="loader-text">Preparing your smile...</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="site-nav">
+      <a href="index.html" class="logo" data-cursor="hover">
+        <img src="Assets/Dr Manisha's Logo-01.png" alt="Dr. Manisha Logo" />
+      </a>
+      <button class="menu-btn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="desktop-nav">
+        <button
+          class="dark-mode-toggle"
+          style="
+            background: none;
+            border: none;
+            color: var(--text-main);
+            cursor: pointer;
+            font-size: 1.2rem;
+          "
+          aria-label="Toggle Dark Mode"
+        >
+          🌓
+        </button>
+        <a
+          href="index.html"
+          class="desktop-link"
+          data-cursor="hover"
+          
+          >Home</a
+        >
+        <a href="about.html" class="desktop-link" data-cursor="hover">About</a>
+        <div class="dropdown">
+          <a href="services.html" class="desktop-link dropdown-link" data-cursor="hover" style="border-bottom: 1px solid var(--text-main);">
+            Services <i data-lucide="chevron-down"></i>
+          </a>
+          <div class="dropdown-content">
+            <a href="teeth-whitening.html"><i data-lucide="sparkles"></i> Teeth Whitening</a>
+            <a href="root-canal.html"><i data-lucide="activity"></i> Root Canal</a>
+            <a href="tooth-extraction.html"><i data-lucide="scissors"></i> Tooth Extraction</a>
+            <a href="teeth-cleaning.html"><i data-lucide="droplets"></i> Teeth Cleaning</a>
+            <a href="gum-disease-treatment.html"><i data-lucide="shield"></i> Gum Disease</a>
+            <a href="teeth-filling.html"><i data-lucide="pen-tool"></i> Teeth Filling</a>
+            <a href="dental-crown-and-bridge.html"><i data-lucide="layers"></i> Crowns & Bridges</a>
+            <a href="dental-implants.html"><i data-lucide="anchor"></i> Dental Implants</a>
+            <a href="denture-treatment.html"><i data-lucide="smile"></i> Denture Treatment</a>
+            <a href="full-mouth-rehabilitation.html"><i data-lucide="refresh-cw"></i> Full Mouth Rehab</a>
+            <a href="dental-veneers.html"><i data-lucide="image"></i> Dental Veneers</a>
+            <a href="smile-makeover.html"><i data-lucide="star"></i> Smile Makeover</a>
+            <a href="clear-braces.html"><i data-lucide="circle"></i> Clear Braces</a>
+            <a href="braces-treatment.html"><i data-lucide="grid"></i> Braces Treatment</a>
+            <a href="pediatric-dentistry.html"><i data-lucide="baby"></i> Pediatric Dentistry</a>
+          </div>
+        </div>
+        <a href="dental-tourism.html" class="desktop-link" data-cursor="hover"
+          >Dental Tourism</a
+        >
+        <a
+          href="contact.html"
+          class="desktop-link"
+          data-cursor="hover"
+          style="
+            border: 1px solid var(--text-main);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+          "
+          >Contact us</a
+        >
+      </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <!-- Page Hero -->
+    <header class="page-hero" style="padding: clamp(10rem, 15vw, 12rem) 0 clamp(3rem, 5vw, 5rem) 0; background: var(--bg-color); text-align: center; border-bottom: 1px solid rgba(128,128,128,0.1);">
+        <div class="container" style="max-width: 800px; margin: 0 auto;">
+            <div style="display: inline-flex; align-items: center; justify-content: center; gap: 1rem; margin-bottom: 1.5rem;">
+                <div class="animate-icon-float" style="width: 40px; height: 40px; color: var(--accent); display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="anchor" style="width: 100%; height: 100%;"></i>
+                </div>
+                <h1 class="page-title" style="font-size: clamp(2rem, 5vw, 3.5rem); color: var(--heading-color); margin: 0; line-height: 1.2;">Rediscover the Confidence to Eat, Smile, and Live with Permanent Dental Implants in Ahmedabad</h1>
+            </div>
+            <p style="color: var(--text-muted); font-size: clamp(1.1rem, 2vw, 1.3rem); line-height: 1.6; margin: 0;">
+                Permanent Teeth Replacement Solutions in Science City
+            </p>
+        </div>
+    </header>
+
+    <!-- Content Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div  style="font-size: 1.1rem; line-height: 1.8; opacity: 0.9; max-width: 800px; margin: 0 auto;">
+            <p style="margin-bottom: 2rem;">Living with a missing tooth does more than just create a gap in your smile—it can make you hesitant to laugh freely, affect how you enjoy your favorite foods, and even change the shape of your face over time. We understand the quiet impact this can have on your daily life and self-confidence.</p>
+            <p style="margin-bottom: 2rem;">At Dr. Manisha's Multispeciality Dental Clinic in Science City, we provide a lasting solution with our Dental Implants treatment. Unlike other options, a dental implant replaces the entire tooth structure—root and crown—offering a stable, natural-feeling, and permanent foundation for your smile. Let us help you restore not just your tooth, but your quality of life.</p>
+            
+            <h2  style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 1.5rem; margin-top: 3rem;">Why choose our Dental Implant solutions?</h2>
+            <ul style="margin-bottom: 2rem; padding-left: 1.5rem;">
+                <li ><strong>A Truly Permanent Solution:</strong> Implants are designed to last a lifetime, making them the gold standard in Permanent Teeth Replacement in Ahmedabad.</li>
+                <li ><strong>Preserve Your Jawbone:</strong> The implant post stimulates your jaw, preventing the bone loss that typically follows tooth loss.</li>
+                <li ><strong>Eat & Speak with Confidence:</strong> Your new tooth will be strong and secure, with no slipping or discomfort.</li>
+                <li ><strong>Expert, Compassionate Care:</strong> As your trusted Implant Dentist in Ahmedabad, we guide you through every step with empathy and precision.</li>
+            </ul>
+
+            <h2  style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 1.5rem; margin-top: 3rem;">The Modern Solution for Missing Teeth</h2>
+            <p style="margin-bottom: 1.5rem;">A Dental Implant is a small, biocompatible titanium post that is surgically placed into your jawbone. It acts as a new root for your replacement tooth. Over a few months, the bone naturally fuses with the implant in a process called osseointegration, creating an incredibly strong and stable foundation for a custom-made crown.</p>
+            <p style="margin-bottom: 1.5rem;">Whether you need a Single Tooth Implant in Ahmedabad or a comprehensive solution like Full Mouth Dental Implants in Ahmedabad, this treatment is the closest you can get to your natural teeth.</p>
+            
+            <h2  style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 1.5rem; margin-top: 3rem;">Our Gentle and Predictable Dental Implant Procedure</h2>
+            <p style="margin-bottom: 1.5rem;">We believe in making your journey to a new smile clear and comfortable. Here is our step-by-step Dental Implant Procedure:</p>
+            
+            <div style="margin-top: 2rem;">
+                <h3  style="font-size: 1.5rem; margin-bottom: 1rem;">Step 1: In-Depth Consultation & 3D Planning</h3>
+                <p style="margin-bottom: 2rem;">Your journey begins with a conversation and a detailed examination. We use advanced 3D imaging to assess your jawbone density and plan the precise placement of your implant. This digital approach ensures safety and optimal results.</p>
+                
+                <h3  style="font-size: 1.5rem; margin-bottom: 1rem;">Step 2: Precise Implant Placement</h3>
+                <p style="margin-bottom: 2rem;">During a gentle, minor surgical procedure performed under local anesthesia, the implant post is placed into your jawbone. This step is done with great care to ensure your comfort.</p>
+                
+                <h3  style="font-size: 1.5rem; margin-bottom: 1rem;">Step 3: The Healing & Integration Period</h3>
+                <p style="margin-bottom: 2rem;">Over the next few months, your jawbone heals and bonds with the implant surface. This creates a rock-solid foundation. A temporary tooth can be provided during this time so you never have to go without a smile.</p>
+                
+                <h3  style="font-size: 1.5rem; margin-bottom: 1rem;">Step 4: Your Custom-Made Crown</h3>
+                <p style="margin-bottom: 2rem;">Once the implant has fully integrated, we attach a beautiful, custom-made porcelain crown that is color-matched to your surrounding teeth. The result is a seamless, fully functional new tooth.</p>
+            </div>
+
+            <h2  style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 1.5rem; margin-top: 3rem;">The Life-Changing Benefits of Choosing Dental Implants</h2>
+            <ul style="margin-bottom: 2rem; padding-left: 1.5rem;">
+                <li ><strong>Natural Look and Feel:</strong> Your implant-supported tooth will look, feel, and function like a natural tooth.</li>
+                <li ><strong>Protect Your Healthy Teeth:</strong> Unlike a bridge, an implant doesn't require altering adjacent healthy teeth.</li>
+                <li ><strong>Prevent Facial Sagging:</strong> By preserving jawbone, implants maintain your facial structure, helping you look younger.</li>
+                <li ><strong>Unmatched Durability:</strong> With proper care, implants can last a lifetime.</li>
+                <li ><strong>Improved Oral Health:</strong> Implants allow for easy cleaning and flossing between teeth, supporting overall oral hygiene.</li>
+            </ul>
+
+            <!-- FAQ Section -->
+            <div style="margin-top: 4rem; padding: 3rem; background-color: var(--bg-color); border-radius: 20px;">
+                <h2  style="font-family: var(--font-serif); font-size: 2.5rem; margin-bottom: 2rem;">Frequently Asked Questions</h2>
+                
+                <div  style="margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--text-main);">Q1: Are dental implants painful?</h3>
+                    <p style="opacity: 0.8;">The procedure itself is performed under local anesthesia, so you will not feel pain. Afterward, any discomfort is typically mild and can be managed with over-the-counter pain relief. Most patients report that the process was much easier than they expected.</p>
+                </div>
+                
+                <div  style="margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--text-main);">Q2: How long does the entire process take?</h3>
+                    <p style="opacity: 0.8;">The timeline varies, but typically ranges from three to six months. The healing and integration phase is the longest part, ensuring your implant is strong enough to last for decades. We will provide a personalized timeline during your consultation.</p>
+                </div>
+                
+                <div  style="margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--text-main);">Q3: Is everyone a candidate for dental implants?</h3>
+                    <p style="opacity: 0.8;">Most adults in good general health are candidates. The key requirement is sufficient jawbone to support the implant. If you have experienced bone loss, we can often discuss additional procedures, like bone grafting, to make implants possible for you.</p>
+                </div>
+
+                <div  style="margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--text-main);">Q4: How do I care for my dental implant?</h3>
+                    <p style="opacity: 0.8;">You care for it just like a natural tooth! Regular brushing, flossing, and routine dental check-ups are all that's needed to keep your implant and surrounding gums healthy.</p>
+                </div>
+
+                <div  style="margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--text-main);">Q5: What is the cost of a dental implant?</h3>
+                    <p style="opacity: 0.8;">The investment for a Single Tooth Implant in Ahmedabad is higher than other options, but it is also the most cost-effective long-term solution due to its durability and health benefits. During your consultation, we provide a transparent, all-inclusive cost breakdown with no surprises.</p>
+                </div>
+            </div>
+
+            <div  style="margin-top: 4rem; text-align: center; padding: 4rem; background: linear-gradient(135deg, var(--accent) 0%, var(--dark-navy) 100%); color: #ffffff; border-radius: 30px;">
+                <h2 style="font-size: clamp(2rem, 4vw, 2.5rem); font-weight: 700; margin-bottom: 1.5rem;">Ready for a Smile That Feels Like Your Own Again?</h2>
+                <p style="font-size: 1.2rem; opacity: 0.9; margin-bottom: 2.5rem;">Discover why we are considered the Best Dental Implant Clinic and take the first step toward a complete, confident smile.</p>
+                <a href="contact.html" class="cta-button" style="background: white; color: var(--dark-navy); padding: 1.2rem 3rem; font-size: 1.1rem;">Book a Consultation</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="index.html" class="footer-logo" data-cursor="hover">
+              <img src="Assets/Dr Manisha's Logo-01.png" alt="Dr. Manisha Logo" />
+            </a>
+          </div>
+          <div class="footer-col">
+            <p style="opacity: 0.7; margin-bottom: 1rem; font-weight: 600;">Address</p>
+            <p style="line-height: 1.6; text-transform: none;">FF/14, Maurya Times Square,<br />Science City Rd, opp. R K Royal,<br />above Kalupur Commercial Bank,<br />Sola, Ahmedabad, Gujarat 380060</p>
+          </div>
+          <div class="footer-col">
+            <p style="opacity: 0.7; margin-bottom: 1rem; font-weight: 600;">Quick Links</p>
+            <div class="footer-links">
+              <a href="index.html" data-cursor="hover">Home</a>
+              <a href="about.html" data-cursor="hover">About</a>
+              <a href="services.html" data-cursor="hover">Services</a>
+              <a href="dental-tourism.html" data-cursor="hover">Dental Tourism</a>
+              <a href="contact.html" data-cursor="hover">Contact us</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <p style="opacity: 0.7; margin-bottom: 1.5rem; font-weight: 600;">Connect</p>
+            <div class="footer-social-icons">
+              <a href="https://wa.me/918208480710" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-cursor="hover" title="WhatsApp">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+              </a>
+              <a href="https://www.instagram.com/drmanishasdental/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-cursor="hover" title="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/dr-manisha-vasvani-60b9161b2" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-cursor="hover" title="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <p style="opacity: 0.7; margin-bottom: 1rem; font-weight: 600;">Legal</p>
+            <div class="footer-links">
+              <a href="privacy-policy.html" data-cursor="hover">Privacy Policy</a>
+              <span style="opacity: 0.7; margin-top: 1rem; display: block;">&copy; 2026 Dr. Manisha</span>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+    <script src="webgl.js"></script>
+</body>
+</html>

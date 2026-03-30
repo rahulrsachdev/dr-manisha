@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Braces Treatment in Ahmedabad | Dr. Manisha's Multispecialty Dental Clinic</title>
+    <meta name="description" content="Find gentle, personalized braces treatment in Ahmedabad at Dr. Manisha's Multispecialty Dental Clinic, Science City. Achieve a healthier, properly aligned smile with our expert care.">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Initial Loader -->
+    <div class="loader">
+      <div class="loader-icon">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"></path>
+          <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+          <line x1="9" y1="9" x2="9.01" y2="9"></line>
+          <line x1="15" y1="9" x2="15.01" y2="9"></line>
+        </svg>
+      </div>
+      <div class="loader-text">Preparing your smile...</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="site-nav">
+      <a href="index.html" class="logo" data-cursor="hover">
+        <img src="Assets/Dr Manisha's Logo-01.png" alt="Dr. Manisha Logo" />
+      </a>
+      <button class="menu-btn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="desktop-nav">
+        <button
+          class="dark-mode-toggle"
+          style="
+            background: none;
+            border: none;
+            color: var(--text-main);
+            cursor: pointer;
+            font-size: 1.2rem;
+          "
+          aria-label="Toggle Dark Mode"
+        >
+          🌓
+        </button>
+        <a
+          href="index.html"
+          class="desktop-link"
+          data-cursor="hover"
+          
+          >Home</a
+        >
+        <a href="about.html" class="desktop-link" data-cursor="hover">About</a>
+        <div class="dropdown">
+          <a href="services.html" class="desktop-link dropdown-link" data-cursor="hover" style="border-bottom: 1px solid var(--text-main);">
+            Services <i data-lucide="chevron-down"></i>
+          </a>
+          <div class="dropdown-content">
+            <a href="teeth-whitening.html"><i data-lucide="sparkles"></i> Teeth Whitening</a>
+            <a href="root-canal.html"><i data-lucide="activity"></i> Root Canal</a>
+            <a href="tooth-extraction.html"><i data-lucide="scissors"></i> Tooth Extraction</a>
+            <a href="teeth-cleaning.html"><i data-lucide="droplets"></i> Teeth Cleaning</a>
+            <a href="gum-disease-treatment.html"><i data-lucide="shield"></i> Gum Disease</a>
+            <a href="teeth-filling.html"><i data-lucide="pen-tool"></i> Teeth Filling</a>
+            <a href="dental-crown-and-bridge.html"><i data-lucide="layers"></i> Crowns & Bridges</a>
+            <a href="dental-implants.html"><i data-lucide="anchor"></i> Dental Implants</a>
+            <a href="denture-treatment.html"><i data-lucide="smile"></i> Denture Treatment</a>
+            <a href="full-mouth-rehabilitation.html"><i data-lucide="refresh-cw"></i> Full Mouth Rehab</a>
+            <a href="dental-veneers.html"><i data-lucide="image"></i> Dental Veneers</a>
+            <a href="smile-makeover.html"><i data-lucide="star"></i> Smile Makeover</a>
+            <a href="clear-braces.html"><i data-lucide="circle"></i> Clear Braces</a>
+            <a href="braces-treatment.html"><i data-lucide="grid"></i> Braces Treatment</a>
+            <a href="pediatric-dentistry.html"><i data-lucide="baby"></i> Pediatric Dentistry</a>
+          </div>
+        </div>
+        <a href="dental-tourism.html" class="desktop-link" data-cursor="hover"
+          >Dental Tourism</a
+        >
+        <a
+          href="contact.html"
+          class="desktop-link"
+          data-cursor="hover"
+          style="
+            border: 1px solid var(--text-main);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+          "
+          >Contact us</a
+        >
+      </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <!-- Page Hero -->
+    <header class="page-hero" style="padding: clamp(10rem, 15vw, 12rem) 0 clamp(3rem, 5vw, 5rem) 0; background: var(--bg-color); text-align: center; border-bottom: 1px solid rgba(128,128,128,0.1);">
+        <div class="container" style="max-width: 800px; margin: 0 auto;">
+            <div style="display: inline-flex; align-items: center; justify-content: center; gap: 1rem; margin-bottom: 1.5rem;">
+                <div class="animate-icon-float" style="width: 40px; height: 40px; color: var(--accent); display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="grid" style="width: 100%; height: 100%;"></i>
+                </div>
+                <h1 class="page-title" style="font-size: clamp(2rem, 5vw, 3.5rem); color: var(--heading-color); margin: 0; line-height: 1.2;">Braces Treatment for a Healthier, Confident Smile</h1>
+            </div>
+            <p style="color: var(--text-muted); font-size: clamp(1.1rem, 2vw, 1.3rem); line-height: 1.6; margin: 0;">
+                Personalized Orthodontic Care in Science City, Ahmedabad
+            </p>
+        </div>
+    </header>
+
+    <!-- Content Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div  style="font-size: 1.1rem; line-height: 1.8; opacity: 0.9; max-width: 800px; margin: 0 auto;">
+            <p style="margin-bottom: 2rem;">We understand that misaligned teeth affect more than your appearance. They can make proper cleaning difficult, impact comfortable chewing, and even lead to jaw strain. At Dr. Manisha's Multispecialty Dental Clinic in Science City, our braces treatment offers a gentle path to a smile that functions well and supports your long-term oral health.</p>
+            <p style="margin-bottom: 2rem;">We provide personalized braces treatment in Ahmedabad, focused on achieving a result that feels right for you.</p>
+            
+            <h2  style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 1.5rem; margin-top: 3rem;">Understanding Braces Treatment</h2>
+            <p style="margin-bottom: 1.5rem;">Braces are a time-tested approach to carefully guide teeth into their proper position. They use gentle, consistent pressure to slowly move teeth, improving both their function and appearance.</p>
+            <p style="margin-bottom: 1.5rem;">The system consists of brackets bonded to your teeth, a thin archwire that guides movement, and sometimes elastics for specific corrections. Modern braces are designed with your comfort in mind.</p>
+
+            <h2  style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 1.5rem; margin-top: 3rem;">When Braces Can Help</h2>
+            <p style="margin-bottom: 1.5rem;">This treatment addresses underlying issues that impact your daily life. You might consider braces if you have:</p>
+            <ul style="margin-bottom: 2rem; padding-left: 1.5rem;">
+                <li >Crowded or overlapping teeth</li>
+                <li >Gaps between teeth</li>
+                <li >An overbite or underbite</li>
+                <li >Jaw discomfort or difficulty chewing</li>
+            </ul>
+            <p style="margin-bottom: 1.5rem;">Our goal is to create a balanced bite and a smile that is healthier and easier to maintain.</p>
+            
+            <h2  style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 1.5rem; margin-top: 3rem;">Your Braces Treatment Journey</h2>
+            <p style="margin-bottom: 1.5rem;">We guide you through each step with clarity and support.</p>
+            
+            <div style="margin-top: 2rem;">
+                <h3  style="font-size: 1.5rem; margin-bottom: 1rem;">Step 1: Your First Visit</h3>
+                <p style="margin-bottom: 2rem;">We begin with a conversation about your goals, followed by a thorough examination.</p>
+                
+                <h3  style="font-size: 1.5rem; margin-bottom: 1rem;">Step 2: Your Personal Treatment Plan</h3>
+                <p style="margin-bottom: 2rem;">We create a clear plan tailored for you, explaining the process and timeline.</p>
+                
+                <h3  style="font-size: 1.5rem; margin-bottom: 1rem;">Step 3: Getting Your Braces</h3>
+                <p style="margin-bottom: 2rem;">We attach your braces with care, ensuring your comfort throughout the process.</p>
+                
+                <h3  style="font-size: 1.5rem; margin-bottom: 1rem;">Step 4: Regular Visits</h3>
+                <p style="margin-bottom: 2rem;">You will visit us periodically for gentle adjustments and progress checks.</p>
+
+                <h3  style="font-size: 1.5rem; margin-bottom: 1rem;">Step 5: Maintaining Your New Smile</h3>
+                <p style="margin-bottom: 2rem;">After treatment, we provide a retainer to help preserve your beautifully aligned smile.</p>
+            </div>
+
+            <h2  style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 1.5rem; margin-top: 3rem;">Options for Your Treatment</h2>
+            <ul style="margin-bottom: 2rem; padding-left: 1.5rem;">
+                <li ><strong>Metal Braces:</strong> A reliable and effective choice.</li>
+                <li ><strong>Ceramic Braces:</strong> These tooth-colored brackets offer a less noticeable appearance.</li>
+                <li ><strong>Self-Ligating Braces:</strong> A modern system designed for comfort and efficient treatment.</li>
+            </ul>
+
+            <!-- FAQ Section -->
+            <div style="margin-top: 4rem; padding: 3rem; background-color: var(--bg-color); border-radius: 20px;">
+                <h2  style="font-family: var(--font-serif); font-size: 2.5rem; margin-bottom: 2rem;">Frequently Asked Questions</h2>
+                
+                <div  style="margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--text-main);">What is the right age for braces?</h3>
+                    <p style="opacity: 0.8;">While often associated with teenagers, healthy teeth can be straightened at almost any age. We provide orthodontic care for both children and adults.</p>
+                </div>
+                
+                <div  style="margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--text-main);">Will the treatment be uncomfortable?</h3>
+                    <p style="opacity: 0.8;">You may feel some mild pressure after braces are placed or adjusted. This is usually temporary and manageable.</p>
+                </div>
+                
+                <div  style="margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--text-main);">How long does the treatment take?</h3>
+                    <p style="opacity: 0.8;">Treatment time varies based on individual needs, typically ranging from one to two years. We provide a clear estimate after your consultation.</p>
+                </div>
+            </div>
+
+            <div  style="margin-top: 4rem; text-align: center; padding: 4rem; background: linear-gradient(135deg, var(--accent) 0%, var(--dark-navy) 100%); color: #ffffff; border-radius: 30px;">
+                <h2 style="font-size: clamp(2rem, 4vw, 2.5rem); font-weight: 700; margin-bottom: 1.5rem;">Ready to achieve a healthier, properly aligned smile?</h2>
+                <p style="font-size: 1.2rem; opacity: 0.9; margin-bottom: 2.5rem;">Let us help you find the right path for your smile.</p>
+                <a href="contact.html" class="cta-button" style="background: white; color: var(--dark-navy); padding: 1.2rem 3rem; font-size: 1.1rem;">Book a Consultation</a>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="index.html" class="footer-logo" data-cursor="hover">
+              <img src="Assets/Dr Manisha's Logo-01.png" alt="Dr. Manisha Logo" />
+            </a>
+          </div>
+          <div class="footer-col">
+            <p style="opacity: 0.7; margin-bottom: 1rem; font-weight: 600;">Address</p>
+            <p style="line-height: 1.6; text-transform: none;">FF/14, Maurya Times Square,<br />Science City Rd, opp. R K Royal,<br />above Kalupur Commercial Bank,<br />Sola, Ahmedabad, Gujarat 380060</p>
+          </div>
+          <div class="footer-col">
+            <p style="opacity: 0.7; margin-bottom: 1rem; font-weight: 600;">Quick Links</p>
+            <div class="footer-links">
+              <a href="index.html" data-cursor="hover">Home</a>
+              <a href="about.html" data-cursor="hover">About</a>
+              <a href="services.html" data-cursor="hover">Services</a>
+              <a href="dental-tourism.html" data-cursor="hover">Dental Tourism</a>
+              <a href="contact.html" data-cursor="hover">Contact us</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <p style="opacity: 0.7; margin-bottom: 1.5rem; font-weight: 600;">Connect</p>
+            <div class="footer-social-icons">
+              <a href="https://wa.me/918208480710" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-cursor="hover" title="WhatsApp">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+              </a>
+              <a href="https://www.instagram.com/drmanishasdental/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-cursor="hover" title="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/dr-manisha-vasvani-60b9161b2" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-cursor="hover" title="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <p style="opacity: 0.7; margin-bottom: 1rem; font-weight: 600;">Legal</p>
+            <div class="footer-links">
+              <a href="privacy-policy.html" data-cursor="hover">Privacy Policy</a>
+              <span style="opacity: 0.7; margin-top: 1rem; display: block;">&copy; 2026 Dr. Manisha</span>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+    <script src="webgl.js"></script>
+</body>
+</html>
