@@ -1206,14 +1206,16 @@ body.dark-mode .site-footer .footer-logo img {
   }
   /* Fix for floating icons */
   .animate-icon-float {
-    width: 50px !important;
-    height: 50px !important;
+    width: 44px !important;
+    height: 44px !important;
   }
-  .hero .animate-icon-float {
-    right: 15px !important;
-    top: 120px !important;
-    opacity: 0.9 !important;
-    z-index: 10 !important;
+  .hero > .animate-icon-float,
+  .page-hero > .animate-icon-float {
+    right: 1rem !important;
+    left: auto !important;
+    top: 6rem !important;
+    opacity: 0.22 !important;
+    z-index: 1 !important;
   }
   /* Fix for CTA sections */
   [style*="padding: clamp(2rem, 5vw, 4rem)"],
@@ -1304,5 +1306,161 @@ body:not(.dark-mode) .contact-form-card {
 
   .footer-social-icons {
     justify-content: center !important;
+  }
+}
+
+/* Cross-device polish without changing site content/look */
+body:not(.dark-mode) .site-nav,
+body:not(.dark-mode) .desktop-nav {
+  background-color: rgba(238, 243, 250, 0.96);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(17, 48, 89, 0.08);
+}
+
+body.dark-mode .site-nav,
+body.dark-mode .desktop-nav {
+  background-color: rgba(17, 48, 89, 0.96);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+body:not(.dark-mode) .dropdown-content {
+  background-color: rgba(246, 249, 253, 0.98);
+}
+
+body.dark-mode .dropdown-content {
+  background-color: rgba(17, 48, 89, 0.98);
+}
+
+@media (max-width: 1024px) {
+  body:not(.dark-mode) .site-nav,
+  body:not(.dark-mode) .desktop-nav {
+    background-color: rgba(238, 243, 250, 0.96) !important;
+  }
+
+  body.dark-mode .site-nav,
+  body.dark-mode .desktop-nav {
+    background-color: rgba(17, 48, 89, 0.96) !important;
+  }
+
+  .logo {
+    height: 104px;
+  }
+
+  .logo img {
+    height: 208px;
+  }
+
+  .footer-logo img {
+    height: 212px;
+  }
+
+  .section-padding {
+    padding: 4.75rem 2rem;
+  }
+
+  .page-hero {
+    padding: 210px 2rem 4.5rem !important;
+  }
+
+  .hero + .section-padding,
+  .page-hero + .section-padding,
+  .section-padding + .section-padding {
+    padding-top: 4.25rem;
+  }
+
+  .hero > .animate-icon-float,
+  .page-hero > .animate-icon-float,
+  .hero > .animate-icon-float[style*="position: absolute"],
+  .page-hero > .animate-icon-float[style*="position: absolute"],
+  header > .animate-icon-float[style*="position: absolute"],
+  section > .animate-icon-float[style*="position: absolute"] {
+    top: 8.5rem !important;
+    right: 1.5rem !important;
+    left: auto !important;
+    width: 58px !important;
+    height: 58px !important;
+    opacity: 0.2 !important;
+    z-index: 1 !important;
+  }
+}
+
+@media (max-width: 600px) {
+  body:not(.dark-mode) .site-nav,
+  body:not(.dark-mode) .desktop-nav {
+    background-color: rgba(238, 243, 250, 0.97) !important;
+  }
+
+  body.dark-mode .site-nav,
+  body.dark-mode .desktop-nav {
+    background-color: rgba(17, 48, 89, 0.97) !important;
+  }
+
+  .logo {
+    height: 82px;
+  }
+
+  .logo img {
+    height: 164px;
+  }
+
+  .footer-logo img {
+    height: 176px;
+  }
+
+  .desktop-nav {
+    padding: 2.5rem 1.25rem 5rem 1.25rem;
+  }
+
+  .desktop-nav .desktop-link,
+  .desktop-nav .dropdown {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .dropdown-content {
+    gap: 0.35rem;
+  }
+
+  .section-padding {
+    padding: 4.5rem 1.5rem;
+  }
+
+  .page-hero {
+    margin-top: 1rem;
+    padding: 176px 1.5rem 4rem !important;
+  }
+
+  .hero > .animate-icon-float,
+  .page-hero > .animate-icon-float,
+  .hero > .animate-icon-float[style*="position: absolute"],
+  .page-hero > .animate-icon-float[style*="position: absolute"],
+  header > .animate-icon-float[style*="position: absolute"],
+  section > .animate-icon-float[style*="position: absolute"] {
+    top: 7.5rem !important;
+    right: 1rem !important;
+    left: auto !important;
+    width: 52px !important;
+    height: 52px !important;
+    opacity: 0.18 !important;
+    z-index: 1 !important;
+  }
+
+  section[style*="margin-top: -4rem"] {
+    margin-top: 0 !important;
+    padding-top: 4rem !important;
+  }
+
+  .hero + .section-padding,
+  .page-hero + .section-padding,
+  .section-padding + .section-padding {
+    padding-top: 4rem;
+  }
+
+  .section-padding .container > * + * {
+    margin-top: 0.25rem;
   }
 }
