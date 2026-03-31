@@ -1,6 +1,10 @@
 // 2026 Awwwards Standard GSAP Logic
 // Replaces generic WebGL with high-end DOM manipulation
 
+const hasGSAP = () => typeof window.gsap !== "undefined";
+const hasScrollTrigger = () =>
+  hasGSAP() && typeof window.ScrollTrigger !== "undefined";
+
 // 1. Dark Mode Toggle & Mobile Menu
 const initDarkMode = () => {
   const toggleBtns = document.querySelectorAll(".dark-mode-toggle");
@@ -31,15 +35,30 @@ const initLoader = () => {
     return;
   }
 
-  // Simulate loading time for the animation to play
-  setTimeout(() => {
-    gsap.to(loader, {
-      yPercent: -100,
-      duration: 1.2,
-      ease: "power4.inOut",
-      onComplete: initHeroAnimations,
-    });
-  }, 2500);
+  const finishLoader = () => {
+    if (hasGSAP()) {
+      window.gsap.to(loader, {
+        yPercent: -100,
+        duration: 1.2,
+        ease: "power4.inOut",
+        onComplete: () => {
+          loader.style.display = "none";
+          initHeroAnimations();
+        },
+      });
+      return;
+    }
+
+    // Fallback for production/CDN failures: never trap the page behind the loader.
+    loader.style.transform = "translateY(-100%)";
+    loader.style.transition = "transform 0.8s ease";
+    setTimeout(() => {
+      loader.style.display = "none";
+      initHeroAnimations();
+    }, 800);
+  };
+
+  setTimeout(finishLoader, 1200);
 };
 
 // 3. Hero Animations
@@ -47,8 +66,24 @@ const initHeroAnimations = () => {
   const titles = document.querySelectorAll(".hero-title, .page-title");
   const nav = document.querySelector(".site-nav");
 
+  if (!hasGSAP()) {
+    if (nav) {
+      nav.style.transform = "translateY(0)";
+      nav.style.opacity = "1";
+    }
+    titles.forEach((title) => {
+      title.style.transform = "translateY(0)";
+      title.style.opacity = "1";
+    });
+    document.querySelectorAll(".hero-bottom, .page-hero p").forEach((item) => {
+      item.style.opacity = "1";
+      item.style.transform = "translateY(0)";
+    });
+    return;
+  }
+
   if (nav) {
-    gsap.to(nav, {
+    window.gsap.to(nav, {
       y: 0,
       opacity: 1,
       duration: 1,
@@ -56,7 +91,7 @@ const initHeroAnimations = () => {
     });
   }
 
-  gsap.to(titles, {
+  window.gsap.to(titles, {
     y: 0,
     opacity: 1,
     duration: 1.5,
@@ -64,7 +99,7 @@ const initHeroAnimations = () => {
     ease: "power4.out",
   });
 
-  gsap.from(".hero-bottom, .page-hero p", {
+  window.gsap.from(".hero-bottom, .page-hero p", {
     opacity: 0,
     y: 20,
     duration: 1,
@@ -111,13 +146,21 @@ const initMobileMenu = () => {
 
 // 5. Scroll Animations
 const initScrollAnimations = () => {
-  gsap.registerPlugin(ScrollTrigger);
   initMobileMenu();
+
+  if (!hasGSAP() || !hasScrollTrigger()) {
+    document
+      .querySelectorAll(".animate-up, .fade-up")
+      .forEach((item) => item.classList.add("is-visible"));
+    return;
+  }
+
+  window.gsap.registerPlugin(window.ScrollTrigger);
 
   // Animate-up items
   const animateItems = document.querySelectorAll(".animate-up, .fade-up");
   animateItems.forEach((item) => {
-    ScrollTrigger.create({
+    window.ScrollTrigger.create({
       trigger: item,
       start: "top 85%",
       onEnter: () => item.classList.add("is-visible"),
@@ -128,7 +171,7 @@ const initScrollAnimations = () => {
   // Image Parallax
   const imgWrapper = document.querySelector(".editorial-img-wrapper img");
   if (imgWrapper) {
-    gsap.to(imgWrapper, {
+    window.gsap.to(imgWrapper, {
       yPercent: 20,
       ease: "none",
       scrollTrigger: {
@@ -147,7 +190,7 @@ const initScrollAnimations = () => {
     const p = sec.querySelector("p");
 
     if (title) {
-      gsap.from(title, {
+      window.gsap.from(title, {
         y: 50,
         opacity: 0,
         duration: 1,
@@ -159,7 +202,7 @@ const initScrollAnimations = () => {
       });
     }
     if (p) {
-      gsap.from(p, {
+      window.gsap.from(p, {
         y: 30,
         opacity: 0,
         duration: 1,
@@ -181,7 +224,7 @@ const initScrollAnimations = () => {
       const x = e.clientX - rect.left - rect.width / 2;
       const y = e.clientY - rect.top - rect.height / 2;
 
-      gsap.to(magneticBtn, {
+      window.gsap.to(magneticBtn, {
         x: x * 0.4,
         y: y * 0.4,
         duration: 0.3,
@@ -190,7 +233,7 @@ const initScrollAnimations = () => {
     });
 
     magneticBtn.addEventListener("mouseleave", () => {
-      gsap.to(magneticBtn, {
+      window.gsap.to(magneticBtn, {
         x: 0,
         y: 0,
         duration: 0.5,
@@ -202,12 +245,25 @@ const initScrollAnimations = () => {
 
 // Boot up
 document.addEventListener("DOMContentLoaded", () => {
-  if (typeof lucide !== 'undefined') {
-    lucide.createIcons();
+  if (typeof window.lucide !== "undefined") {
+    window.lucide.createIcons();
   }
   initDarkMode();
-  initScrollAnimations();
 
-  // Start loader sequence (which triggers hero animations)
-  initLoader();
+  try {
+    initScrollAnimations();
+  } catch (error) {
+    console.error("Scroll animation init failed:", error);
+  }
+
+  try {
+    initLoader();
+  } catch (error) {
+    console.error("Loader init failed:", error);
+    const loader = document.querySelector(".loader");
+    if (loader) {
+      loader.style.display = "none";
+    }
+    initHeroAnimations();
+  }
 });
