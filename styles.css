@@ -376,7 +376,94 @@ body.dark-mode .logo .logo-dark {
   object-fit: contain;
   display: block;
   filter: brightness(0) saturate(100%) invert(21%) sepia(43%) saturate(1695%)
-    hue-rotate(190deg) brightness(93%) contrast(90%);
+      hue-rotate(190deg) brightness(93%) contrast(90%);
+}
+.service-cta {
+  max-width: 920px;
+  margin: 4rem auto 0;
+  text-align: center;
+  padding: 4rem;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--dark-navy) 100%);
+  color: #ffffff;
+  border-radius: 30px;
+  box-shadow: 0 20px 40px rgba(17, 48, 89, 0.18);
+}
+.service-cta-title,
+.service-cta-copy {
+  color: #ffffff !important;
+}
+.service-cta-title {
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+.service-cta-copy {
+  margin-bottom: 2rem;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  opacity: 0.95;
+}
+.service-cta-button {
+  display: inline-block;
+  background-color: #ffffff;
+  color: var(--dark-navy) !important;
+  padding: 1.2rem 3rem;
+  border-radius: 100px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.service-cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.14);
+}
+.service-cta-button:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.9);
+  outline-offset: 4px;
+}
+.service-cta-compact {
+  max-width: 1200px;
+  margin: 4rem auto 0;
+  text-align: center;
+  padding-top: 3rem;
+  border-top: 1px solid rgba(128, 128, 128, 0.2);
+}
+.service-cta-compact-title {
+  color: var(--heading-color) !important;
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 2.1vw, 2.35rem) !important;
+  line-height: 1.2;
+  margin: 0 auto 1rem;
+  white-space: nowrap;
+}
+.service-cta-compact-copy {
+  color: var(--text-muted) !important;
+  max-width: 760px;
+  margin: 0 auto 2rem;
+  line-height: 1.7;
+}
+.service-cta-compact-button {
+  color: var(--text-main);
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+.service-cta-compact-button:hover {
+  transform: translateY(-2px);
+  background-color: var(--accent);
+  border-color: var(--accent) !important;
+  color: var(--bg-color) !important;
+}
+.service-cta-compact-button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
 }
 body.dark-mode .service-nav-icon,
 body.dark-mode .service-card-icon,
@@ -1058,15 +1145,21 @@ body.dark-mode .site-footer .footer-logo img {
     gap: 2rem !important;
   }
   
-  /* Fix CTA text on tablets to be one line */
-  .section-padding > div > div[style*="text-align: center"] h2 {
-    font-size: clamp(1.5rem, 4vw, 2.5rem) !important;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+  .service-cta {
+    padding: 3rem 2rem;
   }
-  .section-padding > div > div[style*="text-align: center"] p {
-    font-size: clamp(0.9rem, 2vw, 1rem) !important;
+  .service-cta-title {
+    font-size: clamp(1.75rem, 4vw, 2.3rem) !important;
+    white-space: normal;
+  }
+  .service-cta-copy {
+    font-size: 1rem !important;
+  }
+  .service-cta-compact-title {
+    font-size: clamp(1.65rem, 3vw, 2rem) !important;
+  }
+  .service-cta-compact-copy {
+    font-size: 1rem !important;
   }
   /* Fix for images in grids */
   .section-padding div[style*="aspect-ratio"],
@@ -1159,8 +1252,32 @@ body:not(.dark-mode) .contact-form-card {
     gap: 1rem !important;
   }
   
-  .section-padding > div > div[style*="text-align: center"] h2 {
+  .service-cta {
+    padding: 2.5rem 1.5rem;
+    border-radius: 24px;
+  }
+  .service-cta-title {
     white-space: normal;
+    font-size: clamp(1.6rem, 7vw, 2.1rem) !important;
+  }
+  .service-cta-copy {
+    font-size: 0.98rem !important;
+  }
+  .service-cta-button {
+    width: 100%;
+    max-width: 320px;
+    padding: 1rem 1.75rem;
+  }
+  .service-cta-compact-title {
+    white-space: normal;
+    font-size: clamp(1.6rem, 7vw, 2rem) !important;
+  }
+  .service-cta-compact-copy {
+    font-size: 0.98rem !important;
+  }
+  .service-cta-compact-button {
+    width: 100%;
+    max-width: 320px;
   }
 
   .footer-social-icons {
