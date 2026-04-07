@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Dr Manisha | 2026 Awwwards Dental Experience</title>
+
+    <!-- 2026 Tech Stack CDNs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" crossorigin href="/assets/styles-NwdckQBN.css">
+  </head>
+  <body>
+    <!-- Initial Loader -->
+    <div class="loader">
+      <div class="loader-icon">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"></path>
+          <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+          <line x1="9" y1="9" x2="9.01" y2="9"></line>
+          <line x1="15" y1="9" x2="15.01" y2="9"></line>
+        </svg>
+      </div>
+      <div class="loader-text">Preparing your smile...</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="site-nav">
+      <a href="index.html" class="logo" data-cursor="hover">
+        <img class="logo-light" src="/assets/Dr%20Manisha's%20Logo-01-C_OToipZ.png" alt="Dr. Manisha Logo" />
+        <img class="logo-dark" src="/assets/Dr-Manisha's-Logo-1-DHrr49be.png" alt="Dr. Manisha Logo" />
+      </a>
+      <button class="menu-btn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="desktop-nav">
+        <button
+          class="dark-mode-toggle"
+          style="
+            background: none;
+            border: none;
+            color: var(--text-main);
+            cursor: pointer;
+            font-size: 1.2rem;
+          "
+          aria-label="Toggle Dark Mode"
+        >
+          🌓
+        </button>
+        <a href="index.html" class="desktop-link" data-cursor="hover">Home</a>
+        <a href="about.html" class="desktop-link" data-cursor="hover">About</a>
+        <div class="dropdown">
+          <a
+            href="services.html"
+            class="desktop-link dropdown-link"
+            data-cursor="hover"
+          >
+            Services <i data-lucide="chevron-down"></i>
+          </a>
+          <div class="dropdown-content">
+            <a href="teeth-whitening.html"
+            ><img src="/assets/tooth-whitening-DUhmHf03.png" alt="" class="service-nav-icon" /> Teeth Whitening</a
+            >
+            <a href="root-canal.html"
+            ><img src="/assets/root-canal-QVgpRhmk.png" alt="" class="service-nav-icon" /> Root Canal</a
+            >
+            <a href="tooth-extraction.html"
+            ><img src="/assets/tooth-extraction-D17SkBvT.png" alt="" class="service-nav-icon" /> Tooth Extraction</a
+            >
+            <a href="teeth-cleaning.html"
+            ><img src="/assets/teeth-cleaning-DicHs0kR.png" alt="" class="service-nav-icon" /> Teeth Cleaning</a
+            >
+            <a href="gum-disease-treatment.html"
+            ><img src="/assets/gum-disease-CF-AUwi1.png" alt="" class="service-nav-icon" /> Gum Disease</a
+            >
+            <a href="teeth-filling.html"
+            ><img src="/assets/teeth-filling-ZDGlLscE.png" alt="" class="service-nav-icon" /> Teeth Filling</a
+            >
+            <a href="dental-crown-and-bridge.html"
+            ><img src="/assets/crown-and-bridge-AI3Okamd.png" alt="" class="service-nav-icon" /> Crowns & Bridges</a
+            >
+            <a href="dental-implants.html"
+            ><img src="/assets/dental-implant-h-e6Onck.png" alt="" class="service-nav-icon" /> Dental Implants</a
+            >
+            <a href="denture-treatment.html"
+            ><img src="/assets/denture-treatment-CW7igrCO.png" alt="" class="service-nav-icon" /> Denture Treatment</a
+            >
+            <a href="full-mouth-rehabilitation.html"
+            ><img src="/assets/full-mouth-rehab-Bib5yI1B.png" alt="" class="service-nav-icon" /> Full Mouth Rehab</a
+            >
+            <a href="dental-veneers.html"
+            ><img src="/assets/dental-veneers-BKt-9KDI.png" alt="" class="service-nav-icon" /> Dental Veneers</a
+            >
+            <a href="smile-makeover.html"
+              ><img src="/assets/smile-makeover-CJe_Jlc9.png" alt="" class="service-nav-icon" /> Smile Makeover</a
+            >
+            <a href="clear-braces.html"
+              ><img src="/assets/clear-braces-D8Jd5q1L.png" alt="" class="service-nav-icon" /> Clear Braces</a
+            >
+            <a href="braces-treatment.html"
+              ><img src="/assets/braces-treatment-BCDlkeMQ.png" alt="" class="service-nav-icon" /> Braces Treatment</a
+            >
+            <a href="pediatric-dentistry.html"
+              ><img src="/assets/pediatric-dentistry-D6X3uI41.png" alt="" class="service-nav-icon" /> Pediatric Dentistry</a
+            >
+          </div>
+        </div>
+        <a href="dental-tourism.html" class="desktop-link" data-cursor="hover"
+          >Dental Tourism</a
+        >
+        <a
+          href="contact.html"
+          class="desktop-link"
+          data-cursor="hover"
+          style="
+            border: 1px solid var(--text-main);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+          "
+          >Contact us</a
+        >
+      </div>
+    </nav>
+
+    <main data-scroll-container>
+      <!-- Page Hero -->
+      <header
+        class="page-hero"
+        style="
+          padding: clamp(8rem, 15vw, 12rem) 0 clamp(4rem, 10vw, 8rem) 0;
+          background: linear-gradient(
+            180deg,
+            var(--bg-color) 0%,
+            var(--border-color) 100%
+          );
+          position: relative;
+          overflow: hidden;
+        "
+      >
+        <div class="container" style="position: relative; z-index: 2">
+          <div class="fade-up">
+            <h1 class="page-title text-gradient">Get in Touch.</h1>
+          </div>
+          <p
+            class="fade-up delay-100"
+            style="color: var(--secondary); font-size: 1.5rem; max-width: 600px"
+          >
+            We're here to answer your questions and help you schedule your next
+            visit.
+          </p>
+        </div>
+
+        <!-- Decorative blob -->
+        <div
+          class="animate-icon-pulse"
+          style="
+            position: absolute;
+            top: -10%;
+            right: -5%;
+            width: 500px;
+            height: 500px;
+            background: var(--accent-light);
+            border-radius: 50%;
+            filter: blur(100px);
+            opacity: 0.2;
+            z-index: 1;
+          "
+        ></div>
+
+        <!-- Floating Tooth Element -->
+        <div
+          class="animate-icon-float"
+          style="
+            position: absolute;
+            top: 45%;
+            right: 5%;
+            width: clamp(50px, 12vw, 120px);
+            height: clamp(50px, 12vw, 120px);
+            opacity: 1;
+            z-index: 0;
+            pointer-events: none;
+            color: var(--text-main);
+          "
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            style="width: 100%; height: 100%"
+          >
+            <path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"></path>
+            <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+            <line x1="9" y1="9" x2="9.01" y2="9"></line>
+            <line x1="15" y1="9" x2="15.01" y2="9"></line>
+          </svg>
+        </div>
+      </header>
+
+      <!-- Contact Content -->
+      <section
+        class="section-padding"
+        style="background-color: var(--bg-color)"
+      >
+        <div class="container">
+          <div class="contact-stack">
+            <div class="fade-up contact-info-card contact-hero-card">
+              <p class="contact-eyebrow">Contact Us</p>
+
+              <div class="contact-cta-row">
+                <a
+                  href="https://calendly.com/drmanishasdental/30min?month=2026-03"
+                  target="_blank"
+                  class="contact-action-button contact-action-primary"
+                >
+                  <i data-lucide="calendar" style="width: 18px"></i>
+                  Book on Calendly
+                </a>
+                <a
+                  href="https://wa.me/918208480710"
+                  target="_blank"
+                  class="contact-action-button contact-action-secondary"
+                >
+                  <i data-lucide="message-circle" style="width: 18px"></i>
+                  WhatsApp Us
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-panel-grid">
+              <div class="fade-up delay-100 contact-info-card contact-detail-card">
+                <p class="contact-label">Phone</p>
+                <a href="tel:+918208480710" class="contact-value contact-value-large"
+                  >+91 82084 80710</a
+                >
+              </div>
+
+              <div class="fade-up delay-200 contact-info-card contact-detail-card">
+                <p class="contact-label">Email</p>
+                <a href="mailto:drmanishasdental@gmail.com" class="contact-value"
+                  >drmanishasdental@gmail.com</a
+                >
+              </div>
+
+              <div class="fade-up delay-300 contact-info-card contact-detail-card contact-visit-card">
+                <p class="contact-label">Visit The Clinic</p>
+                <p class="contact-value">
+                  FF/14, Maurya Times Square,<br />Science City Rd, opp. R K
+                  Royal,<br />above Kalupur Commercial Bank,<br />Sola,
+                  Ahmedabad, Gujarat 380060
+                </p>
+                <div class="contact-hours-block">
+                  <p class="contact-label" style="margin-bottom: 0.5rem">Opening Hours</p>
+                  <p class="contact-value">
+                  Mon - Sat: 10:00 AM - 8:00 PM<br />Sunday: By Appointment Only
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Map Section -->
+      <section class="section-padding fade-up">
+        <div class="container">
+          <div
+            style="
+              border-radius: 18px;
+              overflow: hidden;
+              height: 420px;
+              background-color: var(--bg-color);
+            "
+          >
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117459.20889424234!2d72.35856159726559!3d23.075111699999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e9d0ffdc0b651%3A0xa2e3c1041584626a!2sDr%20Manisha&#39;s%20Multispecialty%20Dental%20Clinic!5e0!3m2!1sen!2sin!4v1774695230889!5m2!1sen!2sin"
+              width="100%"
+              height="100%"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="index.html" class="footer-logo" data-cursor="hover">
+              <img
+                src="/assets/Dr-Manisha's-Logo-1-DHrr49be.png"
+                alt="Dr. Manisha Logo"
+              />
+            </a>
+          </div>
+          <div class="footer-col">
+            <p style="opacity: 0.7; margin-bottom: 1rem; font-weight: 600">
+              Address
+            </p>
+            <p style="line-height: 1.6; text-transform: none">
+              FF/14, Maurya Times Square,<br />Science City Rd, opp. R K
+              Royal,<br />above Kalupur Commercial Bank,<br />Sola, Ahmedabad,
+              Gujarat 380060
+            </p>
+          </div>
+          <div class="footer-col">
+            <p style="opacity: 0.7; margin-bottom: 1rem; font-weight: 600">
+              Quick Links
+            </p>
+            <div class="footer-links">
+              <a href="index.html" data-cursor="hover">Home</a>
+              <a href="about.html" data-cursor="hover">About</a>
+              <a href="services.html" data-cursor="hover">Services</a>
+              <a href="dental-tourism.html" data-cursor="hover"
+                >Dental Tourism</a
+              >
+              <a href="contact.html" data-cursor="hover">Contact us</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <p style="opacity: 0.7; margin-bottom: 1.5rem; font-weight: 600">
+              Connect
+            </p>
+            <div class="footer-social-icons">
+              <a
+                href="https://wa.me/918208480710"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                data-cursor="hover"
+                title="WhatsApp"
+              >
+                <img src="/assets/whatsapp-footer-BOPKQtXu.png" alt="WhatsApp" class="social-icon-image" />
+              </a>
+              <a
+                href="https://www.instagram.com/drmanishasdental/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                data-cursor="hover"
+                title="Instagram"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/dr-manisha-vasvani-60b9161b2"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                data-cursor="hover"
+                title="LinkedIn"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                  />
+                  <rect width="4" height="12" x="2" y="9" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <p style="opacity: 0.7; margin-bottom: 1rem; font-weight: 600">
+              Legal
+            </p>
+            <div class="footer-links">
+              <a href="privacy-policy.html" data-cursor="hover"
+                >Privacy Policy</a
+              >
+              <span style="opacity: 0.7; margin-top: 1rem; display: block"
+                >&copy; 2026 Dr. Manisha</span
+              >
+            </div>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Init Scripts -->
+    <script src="webgl.js"></script>
+  </body>
+</html>
+
