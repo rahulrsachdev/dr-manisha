@@ -1619,16 +1619,21 @@ body.dark-mode .dropdown-content {
     gap: 0.35rem;
   }
 
+  section .container > .services-grid,
   .services-grid,
   .services-grid[style] {
+    display: grid !important;
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 1rem !important;
+    gap: 0.85rem !important;
+    align-items: stretch !important;
   }
 
+  section .container > .services-grid > a,
   .services-grid > a,
   .services-grid[style] > a {
     min-width: 0 !important;
     width: 100% !important;
+    display: block !important;
   }
 
   .services-grid .hover-card {
@@ -1658,7 +1663,7 @@ body.dark-mode .dropdown-content {
   }
 
   .section-padding {
-    padding: 4.5rem 1.5rem;
+    padding: 3.25rem 1.25rem;
   }
 
   .page-hero {
@@ -1677,19 +1682,27 @@ body.dark-mode .dropdown-content {
 
   section[style*="margin-top: -4rem"] {
     margin-top: 0 !important;
-    padding-top: 4rem !important;
+    padding-top: 3rem !important;
   }
 
   .hero + .section-padding,
   .page-hero + .section-padding,
   .section-padding + .section-padding {
-    padding-top: 4rem;
+    padding-top: 3rem;
   }
 
   .section-padding .container > * + * {
     margin-top: 0.25rem;
   }
+  .footer-grid {
+    gap: 1rem;
+  }
+
+  .footer-logo {
+    margin-bottom: -1.25rem;
+  }
+
   .footer-col:first-child {
-    margin-bottom: -0.5rem;
+    margin-bottom: -1.5rem;
   }
 }
