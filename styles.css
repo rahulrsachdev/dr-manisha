@@ -1584,15 +1584,15 @@ body.dark-mode .dropdown-content {
   }
 
   .logo {
-    height: 180px;
+    height: 120px;
   }
 
   .logo img {
-    height: 360px;
+    height: 240px;
   }
 
   .footer-logo img {
-    height: 256px;
+    height: 320px;
   }
 
   .desktop-nav {
@@ -1610,7 +1610,8 @@ body.dark-mode .dropdown-content {
     display: none !important;
   }
 
-  .desktop-nav .dropdown-link i {
+  .desktop-nav .dropdown-link i,
+  .desktop-nav .dropdown-link svg {
     display: none !important;
   }
 
@@ -1618,9 +1619,16 @@ body.dark-mode .dropdown-content {
     gap: 0.35rem;
   }
 
-  .services-grid {
+  .services-grid,
+  .services-grid[style] {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 1rem !important;
+  }
+
+  .services-grid > a,
+  .services-grid[style] > a {
+    min-width: 0 !important;
+    width: 100% !important;
   }
 
   .services-grid .hover-card {
