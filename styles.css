@@ -1454,11 +1454,6 @@ body.dark-mode .contact-action-secondary {
     grid-template-columns: 1fr !important;
     gap: 2rem !important;
   }
-  .services-grid,
-  .section-padding .services-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 1.25rem !important;
-  }
   form div[style*="grid-template-columns: 1fr 1fr"] {
     grid-template-columns: 1fr !important;
     gap: 1rem !important;
@@ -1589,15 +1584,15 @@ body.dark-mode .dropdown-content {
   }
 
   .logo {
-    height: 90px;
-  }
-
-  .logo img {
     height: 180px;
   }
 
+  .logo img {
+    height: 360px;
+  }
+
   .footer-logo img {
-    height: 128px;
+    height: 256px;
   }
 
   .desktop-nav {
@@ -1616,7 +1611,7 @@ body.dark-mode .dropdown-content {
   }
 
   .desktop-nav .dropdown-link i {
-    display: none;
+    display: none !important;
   }
 
   .dropdown-content {
