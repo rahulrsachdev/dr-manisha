@@ -800,6 +800,15 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   gap: 2rem;
 }
 
+.contact-stack {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.contact-hero-card {
+  min-height: auto;
+}
+
 .contact-info-card {
   background-color: var(--card-bg);
   padding: clamp(1.5rem, 4vw, 3rem);
@@ -892,10 +901,26 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   gap: 1.5rem;
 }
 
+.contact-panel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
 .contact-detail-card {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
+}
+
+.contact-visit-card {
+  grid-column: span 1;
+}
+
+.contact-hours-block {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(17, 48, 89, 0.12);
 }
 
 .contact-value {
@@ -928,6 +953,10 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
 
   .contact-layout {
     gap: 1.5rem;
+  }
+
+  .contact-panel-grid {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -1420,6 +1449,37 @@ body.dark-mode .contact-action-secondary {
   border-color: rgba(255, 255, 255, 0.14);
 }
 
+body.dark-mode .contact-hours-block {
+  border-top-color: rgba(255, 255, 255, 0.12);
+}
+
+body.dark-mode .section-padding p,
+body.dark-mode .section-padding li,
+body.dark-mode .contact-card-copy,
+body.dark-mode .contact-helper,
+body.dark-mode .contact-value {
+  color: rgba(231, 238, 248, 0.88);
+}
+
+body.dark-mode [style*="color: var(--text-muted)"] {
+  color: rgba(231, 238, 248, 0.88) !important;
+}
+
+body.dark-mode [style*="background: var(--card-bg)"],
+body.dark-mode [style*="background-color: var(--card-bg)"],
+body.dark-mode .hover-card,
+body.dark-mode .treatment-card {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.22) !important;
+}
+
+body.dark-mode .page-hero,
+body.dark-mode .hero,
+body.dark-mode .section-padding,
+body.dark-mode section[style*="background-color: var(--bg-color)"] {
+  color: var(--text-main);
+}
+
 /* Service Pages Styling Fix to Match Home Page */
 .section-padding h1,
 .section-padding h2,
@@ -1564,6 +1624,11 @@ body.dark-mode .dropdown-content {
     padding: 170px 2rem 3.5rem !important;
   }
 
+  .hero .container,
+  .page-hero .container {
+    padding-right: 5.25rem !important;
+  }
+
   .hero + .section-padding,
   .page-hero + .section-padding,
   .section-padding + .section-padding {
@@ -1572,12 +1637,12 @@ body.dark-mode .dropdown-content {
 
   .hero > .animate-icon-float,
   .page-hero > .animate-icon-float {
-    top: 7.5rem !important;
-    right: 1.1rem !important;
+    top: 8.75rem !important;
+    right: 1.15rem !important;
     left: auto !important;
     width: 58px !important;
     height: 58px !important;
-    opacity: 0.26 !important;
+    opacity: 0.22 !important;
     z-index: 1 !important;
     color: var(--text-main) !important;
     animation: icon-float-side-mobile 6s ease-in-out infinite !important;
@@ -1689,14 +1754,19 @@ body.dark-mode .dropdown-content {
     padding: 146px 1.5rem 3rem !important;
   }
 
+  .hero .container,
+  .page-hero .container {
+    padding-right: 4.5rem !important;
+  }
+
   .hero > .animate-icon-float,
   .page-hero > .animate-icon-float {
-    top: 7rem !important;
-    right: 0.85rem !important;
+    top: 8rem !important;
+    right: 0.9rem !important;
     left: auto !important;
     width: 44px !important;
     height: 44px !important;
-    opacity: 0.24 !important;
+    opacity: 0.2 !important;
     z-index: 1 !important;
     color: var(--text-main) !important;
     animation: icon-float-side-mobile 6s ease-in-out infinite !important;
