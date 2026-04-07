@@ -28,7 +28,7 @@ const initFooterCredit = () => {
     const credit = document.createElement("div");
     credit.className = "footer-credit";
     credit.innerHTML =
-      'Built with <span class="footer-credit-heart" aria-hidden="true">♥</span> by Rahul Sachdev <a href="mailto:rahulrsachdev@gmail.com">rahulrsachdev@gmail.com</a>';
+      'Built with <span class="footer-credit-heart" aria-hidden="true">&#9829;</span> by <a href="mailto:rahulrsachdev@gmail.com">Rahul Sachdev</a>';
     footer.appendChild(credit);
   });
 };
