@@ -725,7 +725,8 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
 }
 
 .social-icon-btn i,
-.social-icon-btn svg {
+.social-icon-btn svg,
+.social-icon-btn img {
   width: 20px;
   height: 20px;
   z-index: 2;
@@ -759,8 +760,14 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   top: 0;
 }
 
-.social-icon-btn:hover i {
+.social-icon-btn:hover i,
+.social-icon-btn:hover img {
   transform: rotate(360deg);
+}
+
+.social-icon-image {
+  object-fit: contain;
+  filter: brightness(0) invert(1);
 }
 
 /* Contact Page Grid */
