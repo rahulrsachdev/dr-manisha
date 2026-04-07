@@ -1506,6 +1506,7 @@ body:not(.dark-mode) .desktop-nav {
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid rgba(17, 48, 89, 0.14);
+  box-shadow: 0 10px 24px rgba(17, 48, 89, 0.08);
 }
 
 body.dark-mode .site-nav,
@@ -1514,6 +1515,7 @@ body.dark-mode .desktop-nav {
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
 }
 
 body:not(.dark-mode) .dropdown-content {
@@ -1569,24 +1571,21 @@ body.dark-mode .dropdown-content {
   }
 
   .hero > .animate-icon-float,
-  .page-hero > .animate-icon-float,
-  .hero > .animate-icon-float[style*="position: absolute"],
-  .page-hero > .animate-icon-float[style*="position: absolute"],
-  header > .animate-icon-float[style*="position: absolute"],
-  section > .animate-icon-float[style*="position: absolute"] {
-    top: 52% !important;
-    right: 1.25rem !important;
+  .page-hero > .animate-icon-float {
+    top: 7.5rem !important;
+    right: 1.1rem !important;
     left: auto !important;
     width: 58px !important;
     height: 58px !important;
-    opacity: 0.34 !important;
+    opacity: 0.26 !important;
     z-index: 1 !important;
     color: var(--text-main) !important;
     animation: icon-float-side-mobile 6s ease-in-out infinite !important;
+    display: block !important;
   }
 
   body:has(.services-grid) .page-hero > .animate-icon-float,
-  body:has(.services-grid) header > .animate-icon-float[style*="position: absolute"] {
+  body:has(.services-grid) .hero > .animate-icon-float {
     display: none !important;
   }
 }
@@ -1691,17 +1690,13 @@ body.dark-mode .dropdown-content {
   }
 
   .hero > .animate-icon-float,
-  .page-hero > .animate-icon-float,
-  .hero > .animate-icon-float[style*="position: absolute"],
-  .page-hero > .animate-icon-float[style*="position: absolute"],
-  header > .animate-icon-float[style*="position: absolute"],
-  section > .animate-icon-float[style*="position: absolute"] {
-    top: 54% !important;
+  .page-hero > .animate-icon-float {
+    top: 7rem !important;
     right: 0.85rem !important;
     left: auto !important;
     width: 44px !important;
     height: 44px !important;
-    opacity: 0.32 !important;
+    opacity: 0.24 !important;
     z-index: 1 !important;
     color: var(--text-main) !important;
     animation: icon-float-side-mobile 6s ease-in-out infinite !important;
@@ -1709,7 +1704,7 @@ body.dark-mode .dropdown-content {
   }
 
   body:has(.services-grid) .page-hero > .animate-icon-float,
-  body:has(.services-grid) header > .animate-icon-float[style*="position: absolute"] {
+  body:has(.services-grid) .hero > .animate-icon-float {
     display: none !important;
   }
 
