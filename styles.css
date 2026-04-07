@@ -795,24 +795,23 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
 }
 
 .contact-layout {
-  grid-template-columns: minmax(320px, 1.15fr) minmax(320px, 1fr);
-  align-items: stretch;
-  gap: 2rem;
-}
-
-.contact-stack {
   display: grid;
-  gap: 1.5rem;
-  max-width: 760px;
+  grid-template-columns: minmax(320px, 1.15fr) minmax(320px, 1fr);
+  align-items: start;
+  gap: 4rem;
 }
 
 .contact-hero-card {
   min-height: auto;
-  padding: 0;
+  padding: 0 0 0.5rem;
   background: transparent;
   border: 0;
   box-shadow: none;
   border-radius: 0;
+}
+
+.contact-layout-minimal {
+  max-width: 1100px;
 }
 
 .contact-info-card {
@@ -865,7 +864,7 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
-  margin-top: 0.25rem;
+  margin-top: 1.5rem;
   padding-top: 0;
 }
 
@@ -902,6 +901,12 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   background: transparent;
 }
 
+.contact-whatsapp-icon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
 .contact-info-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -912,10 +917,11 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   display: grid;
   gap: 0;
   border-top: 1px solid rgba(17, 48, 89, 0.12);
+  max-width: 100%;
 }
 
 .contact-detail-row {
-  padding: 1.1rem 0;
+  padding: 1.2rem 0;
   border-bottom: 1px solid rgba(17, 48, 89, 0.12);
 }
 
@@ -936,7 +942,7 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
 }
 
 .contact-map-wrapper {
-  max-width: 760px;
+  max-width: 1100px;
   border-top: 1px solid rgba(17, 48, 89, 0.12);
   padding-top: 1.5rem;
 }
@@ -954,7 +960,8 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   }
 
   .contact-layout {
-    gap: 1.5rem;
+    grid-template-columns: 1fr;
+    gap: 2rem;
   }
 }
 
@@ -1798,19 +1805,22 @@ body.dark-mode .dropdown-content {
 
 @media (max-width: 600px) {
   body.home-page .hero,
-  body.about-page .hero {
+  body.about-page .hero,
+  body.tourism-page .page-hero {
     padding: 122px 0 2.4rem !important;
     min-height: auto !important;
   }
 
   body.home-page .hero .container,
-  body.about-page .hero .container {
+  body.about-page .hero .container,
+  body.tourism-page .page-hero .container {
     padding-left: 1.25rem !important;
     padding-right: 4.9rem !important;
   }
 
   body.home-page .hero h1,
-  body.about-page .hero h1 {
+  body.about-page .hero h1,
+  body.tourism-page .page-hero h1 {
     font-size: 2rem !important;
     line-height: 1.08 !important;
     max-width: 14.25rem !important;
@@ -1818,12 +1828,14 @@ body.dark-mode .dropdown-content {
   }
 
   body.home-page .hero div[style*="font-size: 1.2rem"],
-  body.about-page .hero div[style*="font-size: 1.2rem"] {
+  body.about-page .hero div[style*="font-size: 1.2rem"],
+  body.tourism-page .page-hero div[style*="font-size: 1.2rem"] {
     max-width: 16.75rem !important;
   }
 
   body.home-page .hero p,
-  body.about-page .hero p {
+  body.about-page .hero p,
+  body.tourism-page .page-hero p {
     font-size: 0.96rem !important;
     line-height: 1.55 !important;
     max-width: none !important;
