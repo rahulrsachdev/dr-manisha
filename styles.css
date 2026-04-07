@@ -802,12 +802,13 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
 
 .contact-stack {
   display: grid;
-  gap: 0.85rem;
+  gap: 1.5rem;
+  max-width: 760px;
 }
 
 .contact-hero-card {
   min-height: auto;
-  padding: 0 0 0.5rem;
+  padding: 0;
   background: transparent;
   border: 0;
   box-shadow: none;
@@ -816,7 +817,7 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
 
 .contact-info-card {
   background-color: transparent;
-  padding: 1rem 0;
+  padding: 0;
   border-radius: 0;
   height: 100%;
   border: 0;
@@ -864,8 +865,8 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
-  margin-top: 0;
-  padding-top: 0.25rem;
+  margin-top: 0.25rem;
+  padding-top: 0;
 }
 
 .contact-action-button {
@@ -907,29 +908,15 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   gap: 1.5rem;
 }
 
-.contact-panel-grid {
+.contact-minimal-list {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0;
   border-top: 1px solid rgba(17, 48, 89, 0.12);
 }
 
-.contact-detail-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  min-height: 100%;
-  padding: 1.4rem 0;
-}
-
-.contact-visit-card {
-  grid-column: span 1;
-}
-
-.contact-hours-block {
-  margin-top: 1rem;
-  padding-top: 1rem;
-  border-top: 1px solid rgba(17, 48, 89, 0.12);
+.contact-detail-row {
+  padding: 1.1rem 0;
+  border-bottom: 1px solid rgba(17, 48, 89, 0.12);
 }
 
 .contact-value {
@@ -948,12 +935,10 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   font-size: 0.95rem;
 }
 
-.contact-panel-grid .contact-detail-card {
-  padding: 1.5rem 0;
-}
-
-.contact-panel-grid .contact-detail-card:not(:last-child) {
-  border-right: 1px solid rgba(17, 48, 89, 0.12);
+.contact-map-wrapper {
+  max-width: 760px;
+  border-top: 1px solid rgba(17, 48, 89, 0.12);
+  padding-top: 1.5rem;
 }
 
 .contact-form-row {
@@ -971,35 +956,11 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   .contact-layout {
     gap: 1.5rem;
   }
-
-  .contact-panel-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 1.25rem;
-    border-top: 1px solid rgba(17, 48, 89, 0.12);
-  }
-
-  .contact-panel-grid .contact-detail-card:not(:last-child) {
-    border-right: 0;
-  }
 }
 
 @media (max-width: 640px) {
   .contact-form-row {
     grid-template-columns: 1fr;
-  }
-
-  .contact-info-grid,
-  .contact-panel-grid {
-    grid-template-columns: 1fr;
-    gap: 0;
-  }
-
-  .contact-panel-grid .contact-detail-card {
-    border-bottom: 1px solid rgba(17, 48, 89, 0.12);
-  }
-
-  .contact-panel-grid .contact-detail-card:last-child {
-    border-bottom: 0;
   }
 
   .contact-cta-row {
@@ -1471,23 +1432,15 @@ body.dark-mode .site-footer .footer-logo img {
   }
 }
 
-/* Contact Box Background Fix */
-body:not(.dark-mode) .contact-info-card,
-body:not(.dark-mode) .contact-form-card {
-  background-color: var(--icon-bg) !important;
-}
-
-body.dark-mode .contact-info-card {
-  border-color: rgba(255, 255, 255, 0.08);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
-}
-
 body.dark-mode .contact-action-secondary {
   border-color: rgba(255, 255, 255, 0.14);
 }
 
-body.dark-mode .contact-hours-block {
+body.dark-mode .contact-minimal-list,
+body.dark-mode .contact-detail-row,
+body.dark-mode .contact-map-wrapper {
   border-top-color: rgba(255, 255, 255, 0.12);
+  border-bottom-color: rgba(255, 255, 255, 0.12);
 }
 
 body.dark-mode .section-padding p,
@@ -1878,12 +1831,14 @@ body.dark-mode .dropdown-content {
   }
 
   body.home-page .hero > .animate-icon-float,
-  body.about-page .hero > .animate-icon-float {
+  body.about-page .hero > .animate-icon-float,
+  body.tourism-page .page-hero > .animate-icon-float {
     top: 50% !important;
     right: 0.95rem !important;
     width: 42px !important;
     height: 42px !important;
     opacity: 0.24 !important;
-    transform: translateY(-50%) !important;
+    display: block !important;
+    animation: icon-float-side-mobile 6s ease-in-out infinite !important;
   }
 }
