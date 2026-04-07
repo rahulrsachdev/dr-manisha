@@ -802,11 +802,12 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
 
 .contact-stack {
   display: grid;
-  gap: 1.5rem;
+  gap: 1.25rem;
 }
 
 .contact-hero-card {
   min-height: auto;
+  padding-bottom: 1.25rem;
 }
 
 .contact-info-card {
@@ -859,7 +860,7 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
-  margin-top: auto;
+  margin-top: 0;
 }
 
 .contact-action-button {
@@ -904,13 +905,14 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
 .contact-panel-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.5rem;
+  gap: 1.25rem;
 }
 
 .contact-detail-card {
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
+  justify-content: center;
+  min-height: 100%;
 }
 
 .contact-visit-card {
@@ -939,6 +941,10 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   font-size: 0.95rem;
 }
 
+.contact-panel-grid .contact-detail-card {
+  padding: 1.5rem 1.75rem;
+}
+
 .contact-form-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -956,7 +962,7 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   }
 
   .contact-panel-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
   }
 }
 
@@ -965,7 +971,8 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
     grid-template-columns: 1fr;
   }
 
-  .contact-info-grid {
+  .contact-info-grid,
+  .contact-panel-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1338,7 +1345,7 @@ body.dark-mode .site-footer .footer-logo img {
     padding: 0.8rem 2rem !important;
   }
   .hero {
-    padding: 144px 1.5rem 3rem;
+    padding: 134px 1.25rem 2.5rem;
     min-height: auto;
   }
   .hero-title {
@@ -1348,7 +1355,7 @@ body.dark-mode .site-footer .footer-logo img {
     margin-left: 0;
   }
   .page-hero {
-    padding: 144px 1.5rem 3rem;
+    padding: 134px 1.25rem 2.5rem;
     min-height: auto;
     align-items: flex-start;
     text-align: left;
@@ -1405,11 +1412,15 @@ body.dark-mode .site-footer .footer-logo img {
   }
   /* Fix for hero section text */
   .hero h1, .page-hero h1 {
-    font-size: 2.5rem !important;
-    line-height: 1.2 !important;
+    font-size: 2.2rem !important;
+    line-height: 1.15 !important;
+    max-width: 16rem !important;
+    margin-bottom: 1.25rem !important;
   }
   .hero p, .page-hero p {
-    font-size: 1.1rem !important;
+    font-size: 1rem !important;
+    line-height: 1.6 !important;
+    max-width: 18rem !important;
   }
   /* Fix for decorative blobs */
   .animate-icon-pulse {
@@ -1751,22 +1762,23 @@ body.dark-mode .dropdown-content {
 
   .page-hero {
     margin-top: 0.5rem;
-    padding: 146px 1.5rem 3rem !important;
+    padding: 134px 1.25rem 2.5rem !important;
   }
 
   .hero .container,
   .page-hero .container {
-    padding-right: 4.5rem !important;
+    padding-right: 4.25rem !important;
+    padding-left: 1.25rem !important;
   }
 
   .hero > .animate-icon-float,
   .page-hero > .animate-icon-float {
-    top: 8rem !important;
-    right: 0.9rem !important;
+    top: 7.25rem !important;
+    right: 0.75rem !important;
     left: auto !important;
-    width: 44px !important;
-    height: 44px !important;
-    opacity: 0.2 !important;
+    width: 38px !important;
+    height: 38px !important;
+    opacity: 0.18 !important;
     z-index: 1 !important;
     color: var(--text-main) !important;
     animation: icon-float-side-mobile 6s ease-in-out infinite !important;
