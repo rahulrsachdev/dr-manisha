@@ -217,189 +217,71 @@
         style="background-color: var(--border-color)"
       >
         <div class="container">
-          <div class="contact-grid contact-grid-single">
-            <!-- Contact Info -->
-            <div
-              class="fade-up contact-info-card"
-              style="
-                background-color: var(--card-bg);
-                padding: clamp(1.5rem, 5vw, 3rem);
-                border-radius: 24px;
-                height: 100%;
-              "
-            >
-              <div style="margin-bottom: 2.5rem">
-                <p
-                  style="
-                    opacity: 0.6;
-                    font-size: 0.9rem;
-                    text-transform: uppercase;
-                    letter-spacing: 0.1em;
-                    margin-bottom: 0.5rem;
-                  "
-                >
-                  Contact No
-                </p>
-                <a
-                  href="tel:+918208480710"
-                  style="
-                    font-size: 1.5rem;
-                    display: block;
-                    margin-bottom: 0.5rem;
-                    color: var(--text-main);
-                    text-decoration: none;
-                  "
-                  >+91 82084 80710</a
-                >
-              </div>
+          <div class="contact-grid contact-layout">
+            <div class="fade-up contact-info-card contact-primary-card">
+              <p class="contact-eyebrow">Contact Us</p>
+              <h2 class="contact-card-title">Book care, ask a question, or visit the clinic.</h2>
+              <p class="contact-card-copy">
+                Reach out in the way that feels easiest for you. We have kept
+                everything clear and direct so the page works smoothly in light
+                and dark mode on every screen size.
+              </p>
 
-              <div style="margin-bottom: 2.5rem">
-                <p
-                  style="
-                    opacity: 0.6;
-                    font-size: 0.9rem;
-                    text-transform: uppercase;
-                    letter-spacing: 0.1em;
-                    margin-bottom: 0.5rem;
-                  "
-                >
-                  For Appointment Booking
-                </p>
+              <div class="contact-cta-row">
                 <a
                   href="https://calendly.com/drmanishasdental/30min?month=2026-03"
                   target="_blank"
-                  style="
-                    font-size: 1.1rem;
-                    color: var(--accent);
-                    font-weight: 700;
-                    text-decoration: none;
-                    display: flex;
-                    align-items: center;
-                    gap: 0.5rem;
-                    border: 1px solid var(--accent);
-                    padding: 0.8rem 1.5rem;
-                    border-radius: 8px;
-                    width: fit-content;
-                    transition: all 0.3s ease;
-                  "
-                  onmouseover="
-                    this.style.backgroundColor = 'var(--accent)';
-                    this.style.color = '#ffffff';
-                  "
-                  onmouseout="
-                    this.style.backgroundColor = 'transparent';
-                    this.style.color = 'var(--accent)';
-                  "
+                  class="contact-action-button contact-action-primary"
                 >
-                  <i data-lucide="calendar" style="width: 20px"></i> Book on
-                  Calendly
+                  <i data-lucide="calendar" style="width: 18px"></i>
+                  Book on Calendly
                 </a>
-              </div>
-
-              <div style="margin-bottom: 2.5rem">
-                <div
-                  style="
-                    margin-bottom: 0.5rem;
-                    display: flex;
-                    align-items: center;
-                    gap: 0.5rem;
-                  "
-                >
-                  <svg
-                    viewBox="0 0 24 24"
-                    style="width: 24px; height: 24px; fill: #25d366"
-                  >
-                    <path
-                      d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"
-                    />
-                  </svg>
-                  <span
-                    style="
-                      opacity: 0.6;
-                      font-size: 0.9rem;
-                      text-transform: uppercase;
-                      letter-spacing: 0.1em;
-                    "
-                    >WhatsApp</span
-                  >
-                </div>
                 <a
                   href="https://wa.me/918208480710"
                   target="_blank"
-                  style="
-                    font-size: 1.5rem;
-                    color: var(--accent);
-                    font-weight: 700;
-                    text-decoration: none;
-                    display: flex;
-                    align-items: center;
-                    gap: 0.5rem;
-                  "
+                  class="contact-action-button contact-action-secondary"
                 >
-                  +91 82084 80710
+                  <i data-lucide="message-circle" style="width: 18px"></i>
+                  WhatsApp Us
                 </a>
               </div>
+            </div>
 
-              <div style="margin-bottom: 2.5rem">
-                <p
-                  style="
-                    opacity: 0.6;
-                    font-size: 0.9rem;
-                    text-transform: uppercase;
-                    letter-spacing: 0.1em;
-                    margin-bottom: 0.5rem;
-                  "
+            <div class="contact-info-grid">
+              <div class="fade-up delay-100 contact-info-card contact-detail-card">
+                <p class="contact-label">Phone</p>
+                <a href="tel:+918208480710" class="contact-value contact-value-large"
+                  >+91 82084 80710</a
                 >
-                  Address
-                </p>
-                <p style="font-size: 1.1rem; line-height: 1.6">
+                <p class="contact-helper">Call us directly for appointments and urgent questions.</p>
+              </div>
+
+              <div class="fade-up delay-200 contact-info-card contact-detail-card">
+                <p class="contact-label">Email</p>
+                <a href="mailto:drmanishasdental@gmail.com" class="contact-value"
+                  >drmanishasdental@gmail.com</a
+                >
+                <p class="contact-helper">Share reports, queries, or follow-up details anytime.</p>
+              </div>
+
+              <div class="fade-up delay-300 contact-info-card contact-detail-card">
+                <p class="contact-label">Clinic Address</p>
+                <p class="contact-value">
                   FF/14, Maurya Times Square,<br />Science City Rd, opp. R K
                   Royal,<br />above Kalupur Commercial Bank,<br />Sola,
                   Ahmedabad, Gujarat 380060
                 </p>
+                <p class="contact-helper">Easy to find in Science City, Ahmedabad.</p>
               </div>
 
-              <div style="margin-bottom: 2.5rem">
-                <p
-                  style="
-                    opacity: 0.6;
-                    font-size: 0.9rem;
-                    text-transform: uppercase;
-                    letter-spacing: 0.1em;
-                    margin-bottom: 0.5rem;
-                  "
-                >
-                  Email Us
-                </p>
-                <a
-                  href="mailto:drmanishasdental@gmail.com"
-                  style="
-                    font-size: 1.1rem;
-                    color: var(--text-main);
-                    text-decoration: none;
-                  "
-                  >drmanishasdental@gmail.com</a
-                >
-              </div>
-
-              <div>
-                <p
-                  style="
-                    opacity: 0.6;
-                    font-size: 0.9rem;
-                    text-transform: uppercase;
-                    letter-spacing: 0.1em;
-                    margin-bottom: 0.5rem;
-                  "
-                >
-                  Opening Hours
-                </p>
-                <p style="font-size: 1.1rem; line-height: 1.6">
+              <div class="fade-up delay-400 contact-info-card contact-detail-card">
+                <p class="contact-label">Opening Hours</p>
+                <p class="contact-value">
                   Mon - Sat: 10:00 AM - 8:00 PM<br />Sunday: By Appointment Only
                 </p>
+                <p class="contact-helper">Plan your visit during clinic hours or book ahead online.</p>
               </div>
             </div>
-
           </div>
         </div>
       </section>
