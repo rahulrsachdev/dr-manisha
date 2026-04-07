@@ -959,7 +959,7 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
 .contact-map-wrapper {
   max-width: 1100px;
   border-top: 1px solid rgba(17, 48, 89, 0.12);
-  padding-top: 1.5rem;
+  padding-top: 0.85rem;
 }
 
 .contact-form-row {
