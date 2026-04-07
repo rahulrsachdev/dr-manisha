@@ -135,7 +135,7 @@ const initMobileMenu = () => {
   // Mobile Dropdown Toggle
   dropdownLinks.forEach(link => {
     link.addEventListener("click", (e) => {
-      if (window.innerWidth <= 1024) {
+      if (window.innerWidth > 600 && window.innerWidth <= 1024) {
         e.preventDefault();
         const dropdown = link.parentElement;
         dropdown.classList.toggle("active");
