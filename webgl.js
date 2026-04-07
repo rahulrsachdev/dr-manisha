@@ -5,6 +5,34 @@ const hasGSAP = () => typeof window.gsap !== "undefined";
 const hasScrollTrigger = () =>
   hasGSAP() && typeof window.ScrollTrigger !== "undefined";
 
+const initFooterCredit = () => {
+  document.querySelectorAll(".site-footer").forEach((footer) => {
+    const legalCol = Array.from(footer.querySelectorAll(".footer-col")).find(
+      (col) => col.textContent.includes("Legal"),
+    );
+
+    if (legalCol) {
+      legalCol.remove();
+    }
+
+    if (!footer.querySelector(".footer-meta")) {
+      const meta = document.createElement("div");
+      meta.className = "footer-meta";
+      meta.innerHTML =
+        '<a href="privacy-policy.html">Privacy Policy</a><span>&copy; 2026 Dr Manisha\'s Dental</span>';
+      footer.appendChild(meta);
+    }
+
+    if (footer.querySelector(".footer-credit")) return;
+
+    const credit = document.createElement("div");
+    credit.className = "footer-credit";
+    credit.innerHTML =
+      'Built with <span class="footer-credit-heart" aria-hidden="true">♥</span> by Rahul Sachdev <a href="mailto:rahulrsachdev@gmail.com">rahulrsachdev@gmail.com</a>';
+    footer.appendChild(credit);
+  });
+};
+
 // 1. Dark Mode Toggle & Mobile Menu
 const initDarkMode = () => {
   const toggleBtns = document.querySelectorAll(".dark-mode-toggle");
@@ -245,6 +273,8 @@ const initScrollAnimations = () => {
 
 // Boot up
 document.addEventListener("DOMContentLoaded", () => {
+  initFooterCredit();
+
   if (typeof window.lucide !== "undefined") {
     window.lucide.createIcons();
   }
