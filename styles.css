@@ -961,7 +961,6 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   width: 18px;
   height: 18px;
   stroke-width: 1.8;
-  animation: contact-icon-float 3.8s ease-in-out infinite;
   transform-origin: center;
 }
 
@@ -969,9 +968,27 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   min-width: 0;
 }
 
-.contact-detail-row:hover .contact-detail-icon svg,
-.contact-detail-row:hover .contact-detail-icon i {
-  animation-duration: 2.6s;
+.contact-detail-icon-phone svg,
+.contact-detail-icon-phone i {
+  animation: contact-icon-dial 3.6s ease-in-out infinite;
+  transform-origin: 55% 60%;
+}
+
+.contact-detail-icon-email svg,
+.contact-detail-icon-email i {
+  animation: contact-icon-send 3.8s ease-in-out infinite;
+}
+
+.contact-detail-icon-address svg,
+.contact-detail-icon-address i {
+  animation: contact-icon-route 4.1s ease-in-out infinite;
+  transform-origin: center 80%;
+}
+
+.contact-detail-icon-hours svg,
+.contact-detail-icon-hours i {
+  animation: contact-icon-clock 4s ease-in-out infinite;
+  transform-origin: center;
 }
 
 .contact-value {
@@ -996,15 +1013,71 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   padding-top: 0.85rem;
 }
 
-@keyframes contact-icon-float {
+@keyframes contact-icon-dial {
   0%,
-  100% {
-    transform: translateY(0) scale(1);
-    opacity: 0.95;
+  100%,
+  55% {
+    transform: rotate(0deg);
+  }
+  15% {
+    transform: rotate(-10deg);
+  }
+  25% {
+    transform: rotate(7deg);
+  }
+  35% {
+    transform: rotate(-6deg);
+  }
+  45% {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes contact-icon-send {
+  0%,
+  100%,
+  60% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  25% {
+    transform: translate(2px, -2px) scale(1.03);
+    opacity: 0.96;
+  }
+  40% {
+    transform: translate(5px, -4px) scale(1.06);
+    opacity: 0.92;
+  }
+}
+
+@keyframes contact-icon-route {
+  0%,
+  100%,
+  60% {
+    transform: translateX(0) translateY(0);
+  }
+  20% {
+    transform: translateX(-2px) translateY(1px);
+  }
+  35% {
+    transform: translateX(3px) translateY(-2px);
   }
   50% {
-    transform: translateY(-2px) scale(1.04);
-    opacity: 1;
+    transform: translateX(0) translateY(-1px);
+  }
+}
+
+@keyframes contact-icon-clock {
+  0%,
+  100%,
+  65% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(12deg);
+  }
+  45% {
+    transform: rotate(24deg);
   }
 }
 
