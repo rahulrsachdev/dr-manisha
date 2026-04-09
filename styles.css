@@ -991,23 +991,21 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   animation-delay: 0.12s;
 }
 
-.contact-email-group {
+.contact-email-envelope {
   transform-origin: center;
-  animation: contact-email-send 2.8s ease-in-out infinite;
+  animation: contact-email-send 2.6s ease-in-out infinite;
 }
 
-.contact-email-trail {
-  stroke-dasharray: 10;
-  stroke-dashoffset: 10;
+.contact-email-flap {
+  transform-origin: 12px 8px;
+  animation: contact-email-open 2.6s ease-in-out infinite;
+}
+
+.contact-email-send-mark {
+  stroke-dasharray: 4;
+  stroke-dashoffset: 4;
   opacity: 0;
-}
-
-.contact-email-trail-1 {
-  animation: contact-email-trail 2.8s ease-in-out infinite;
-}
-
-.contact-email-trail-2 {
-  animation: contact-email-trail 2.8s ease-in-out infinite 0.12s;
+  animation: contact-email-send-mark 2.6s ease-in-out infinite;
 }
 
 .contact-route-line {
@@ -1016,7 +1014,7 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   animation: contact-route-draw 3.2s ease-in-out infinite;
 }
 
-.contact-route-dot {
+.contact-route-car {
   animation: contact-route-drive 3.2s ease-in-out infinite;
   transform-origin: center;
 }
@@ -1090,33 +1088,48 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
 @keyframes contact-email-send {
   0%,
   100% {
-    transform: translateX(0) translateY(0) rotate(0deg);
+    transform: translateX(0) translateY(0) scale(1);
   }
-  20% {
-    transform: translateX(1px) translateY(-0.5px) rotate(-4deg);
+  18% {
+    transform: translateX(0) translateY(0) scale(1);
   }
-  45% {
-    transform: translateX(4px) translateY(-3px) rotate(-8deg);
+  42% {
+    transform: translateX(3.2px) translateY(-2.4px) scale(0.98);
   }
-  60% {
-    transform: translateX(0) translateY(0) rotate(0deg);
+  62% {
+    transform: translateX(0) translateY(0) scale(1);
   }
 }
 
-@keyframes contact-email-trail {
+@keyframes contact-email-open {
   0%,
   100%,
-  35% {
-    stroke-dashoffset: 10;
+  18%,
+  62% {
+    transform: rotate(0deg);
+  }
+  30% {
+    transform: rotate(-10deg);
+  }
+  42% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes contact-email-send-mark {
+  0%,
+  100%,
+  30% {
+    stroke-dashoffset: 4;
     opacity: 0;
   }
   45% {
-    stroke-dashoffset: 5;
-    opacity: 0.6;
+    stroke-dashoffset: 2;
+    opacity: 0.75;
   }
-  60% {
+  58% {
     stroke-dashoffset: 0;
-    opacity: 0.95;
+    opacity: 1;
   }
 }
 
@@ -1141,12 +1154,12 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   0%,
   100%,
   30% {
-    transform: translate(0, 0) scale(0.8);
-    opacity: 0.15;
+    transform: translate(0, 0) scale(0.94);
+    opacity: 0.3;
   }
   55% {
     transform: translate(2.8px, -1.5px) scale(1);
-    opacity: 0.9;
+    opacity: 0.95;
   }
   70% {
     transform: translate(5.2px, -3.2px) scale(1);
