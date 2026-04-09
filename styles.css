@@ -936,8 +936,42 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
 }
 
 .contact-detail-row {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
   padding: 1.2rem 0;
   border-bottom: 1px solid rgba(17, 48, 89, 0.12);
+}
+
+.contact-detail-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--icon-bg);
+  color: var(--accent);
+  box-shadow: inset 0 0 0 1px rgba(17, 48, 89, 0.08);
+}
+
+.contact-detail-icon svg,
+.contact-detail-icon i {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.8;
+  animation: contact-icon-float 3.8s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.contact-detail-content {
+  min-width: 0;
+}
+
+.contact-detail-row:hover .contact-detail-icon svg,
+.contact-detail-row:hover .contact-detail-icon i {
+  animation-duration: 2.6s;
 }
 
 .contact-value {
@@ -960,6 +994,18 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   max-width: 1100px;
   border-top: 1px solid rgba(17, 48, 89, 0.12);
   padding-top: 0.85rem;
+}
+
+@keyframes contact-icon-float {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.95;
+  }
+  50% {
+    transform: translateY(-2px) scale(1.04);
+    opacity: 1;
+  }
 }
 
 .contact-form-row {
@@ -1005,6 +1051,16 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
 
   .contact-minimal-list {
     margin-top: 1.25rem;
+  }
+
+  .contact-detail-row {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 0.85rem;
+  }
+
+  .contact-detail-icon {
+    width: 42px;
+    height: 42px;
   }
 }
 
