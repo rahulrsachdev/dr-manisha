@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/pigmentation-treatment",
+      "destination": "/pigmentation-treatment.html"
+    }
+  ]
+}
