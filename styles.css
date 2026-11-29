@@ -816,8 +816,8 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
     hue-rotate(311deg) brightness(103%) contrast(101%);
 }
 .treatment-card-icon.laser-hair-reduction-icon {
-  width: 40px;
-  height: 40px;
+  width: 48px;
+  height: 48px;
 }
 
 .contact-layout {
@@ -2309,7 +2309,7 @@ body.dark-mode .dropdown-content {
 
   body.tourism-page .page-hero .container {
     padding-left: 1.25rem !important;
-    padding-right: 1.25rem !important;
+    padding-right: 4.9rem !important;
   }
 
   body.tourism-page .page-hero h1 {
@@ -2320,9 +2320,6 @@ body.dark-mode .dropdown-content {
     max-width: 100% !important;
   }
 
-  body.tourism-page .page-hero > .animate-icon-float {
-    top: 8% !important;
-  }
 }
 
 .whatsapp-booking-cta {
