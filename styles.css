@@ -366,6 +366,20 @@ body.dark-mode .logo .logo-dark {
   visibility: visible;
   transform: translateX(-50%) translateY(0);
 }
+.dropdown-section-heading {
+  grid-column: 1 / -1;
+  margin: 0.25rem 0 0;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--accent);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.dropdown-section-heading:first-child {
+  margin-top: 0;
+}
 .dropdown-content a {
   color: var(--text-main);
   padding: 10px 12px;
@@ -393,6 +407,10 @@ body.dark-mode .logo .logo-dark {
   filter: brightness(0) saturate(100%) invert(21%) sepia(43%) saturate(1695%)
     hue-rotate(190deg) brightness(93%) contrast(90%);
 }
+.service-nav-icon.laser-hair-reduction-nav-icon {
+  width: 20px;
+  height: 20px;
+}
 .service-card-icon {
   width: 30px;
   height: 30px;
@@ -400,6 +418,10 @@ body.dark-mode .logo .logo-dark {
   display: block;
   filter: brightness(0) saturate(100%) invert(21%) sepia(43%) saturate(1695%)
     hue-rotate(190deg) brightness(93%) contrast(90%);
+}
+.service-card-icon.laser-hair-reduction-icon {
+  width: 40px;
+  height: 40px;
 }
 .service-page-icon {
   width: 100%;
@@ -792,6 +814,10 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   object-fit: contain;
   filter: brightness(0) saturate(100%) invert(91%) sepia(14%) saturate(1045%)
     hue-rotate(311deg) brightness(103%) contrast(101%);
+}
+.treatment-card-icon.laser-hair-reduction-icon {
+  width: 40px;
+  height: 40px;
 }
 
 .contact-layout {
@@ -1290,6 +1316,15 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
 }
 .site-footer a {
   color: #f7f9fc;
+}
+.site-footer .footer-address-link {
+  text-decoration: underline;
+  text-decoration-color: rgba(247, 249, 252, 0.5);
+  text-underline-offset: 0.2em;
+}
+.site-footer .footer-address-link:hover,
+.site-footer .footer-address-link:focus-visible {
+  text-decoration-color: currentColor;
 }
 .footer-huge-text {
   font-family: var(--font-serif);

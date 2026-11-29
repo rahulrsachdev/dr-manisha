@@ -24,7 +24,7 @@ const copyLegacyScripts = () => {
 const skinTreatmentNavLinks = `
             <a href="/pigmentation-treatment"><i data-lucide="sparkles" class="service-nav-icon" aria-hidden="true"></i> Pigmentation Treatment</a>
             <a href="services.html#acne-scar-care"><i data-lucide="scan-face" class="service-nav-icon" aria-hidden="true"></i> Acne &amp; Scar Care</a>
-            <a href="services.html#laser-hair-reduction"><img src="public/Assets/laser-hair-reduction.png" alt="" class="service-nav-icon" /> Laser Hair Reduction</a>
+            <a href="services.html#laser-hair-reduction"><img src="public/Assets/laser-hair-reduction.png" alt="" class="service-nav-icon laser-hair-reduction-nav-icon" /> Laser Hair Reduction</a>
             <a href="services.html#glutathione-iv-drip"><i data-lucide="droplet" class="service-nav-icon" aria-hidden="true"></i> Glutathione IV Drip</a>
             <a href="services.html#chemical-peels"><i data-lucide="flask-conical" class="service-nav-icon" aria-hidden="true"></i> Chemical Peels</a>
             <a href="services.html#bridal-skin-packages"><i data-lucide="sparkles" class="service-nav-icon" aria-hidden="true"></i> Bridal Skin Packages</a>`;
@@ -49,7 +49,7 @@ const addSiteWideBookingCta = () => ({
       const navWithSkinTreatments = updatedNav.replace(
         /(<div class="dropdown-content">)([\s\S]*?)(<\/div>)/i,
         (_match, openingTag, links, closingTag) =>
-          `${openingTag}${links}${skinTreatmentNavLinks}\n          ${closingTag}`,
+          `${openingTag}<div class="dropdown-section-heading" role="heading" aria-level="3">Dental Services</div>${links}<div class="dropdown-section-heading" role="heading" aria-level="3">Skin &amp; Wellness Services</div>${skinTreatmentNavLinks}\n          ${closingTag}`,
       );
 
       if (navWithSkinTreatments === updatedNav) {
@@ -58,6 +58,28 @@ const addSiteWideBookingCta = () => ({
 
       if (!/<\/body>/i.test(html)) {
         throw new Error('Could not add the WhatsApp booking CTA: missing body element.');
+      }
+
+      const footer = html.match(
+        /<footer\b[^>]*class=["'][^"']*\bsite-footer\b[^"']*["'][^>]*>[\s\S]*?<\/footer>/i,
+      );
+      let htmlWithLinkedAddress = html.replace(nav[0], navWithSkinTreatments);
+
+      if (footer) {
+        const footerWithMapLink = footer[0].replace(
+          /(<p\b[^>]*>)((?:(?!<\/p>)[\s\S])*?FF\/14,\s*Maurya Times Square,(?:(?!<\/p>)[\s\S])*?)<\/p>/i,
+          (_match, openingTag, address) =>
+            `${openingTag}<a class="footer-address-link" href="https://www.google.com/maps/search/?api=1&amp;query=FF%2F14%2C%20Maurya%20Times%20Square%2C%20Science%20City%20Rd%2C%20opp.%20R%20K%20Royal%2C%20above%20Kalupur%20Commercial%20Bank%2C%20Sola%2C%20Ahmedabad%2C%20Gujarat%20380060" target="_blank" rel="noopener noreferrer" aria-label="Open clinic address in Google Maps">${address.trim()}</a></p>`,
+        );
+
+        if (footerWithMapLink === footer[0]) {
+          throw new Error('Could not add a Google Maps link to the clinic footer address.');
+        }
+
+        htmlWithLinkedAddress = htmlWithLinkedAddress.replace(
+          footer[0],
+          footerWithMapLink,
+        );
       }
 
       const bookingCta = `  <a
@@ -74,9 +96,7 @@ const addSiteWideBookingCta = () => ({
   </a>
 </body>`;
 
-return html
-  .replace(nav[0], navWithSkinTreatments)
-  .replace(/<\/body>/i, bookingCta);
+return htmlWithLinkedAddress.replace(/<\/body>/i, bookingCta);
     },
   },
 });
