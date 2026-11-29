@@ -67,7 +67,7 @@ const initLoader = () => {
     if (hasGSAP()) {
       window.gsap.to(loader, {
         yPercent: -100,
-        duration: 0.6,
+        duration: 0.25,
         ease: "power4.inOut",
         onComplete: () => {
           loader.style.display = "none";
@@ -79,14 +79,14 @@ const initLoader = () => {
 
     // Fallback for production/CDN failures: never trap the page behind the loader.
     loader.style.transform = "translateY(-100%)";
-    loader.style.transition = "transform 0.4s ease";
+    loader.style.transition = "transform 0.2s ease";
     setTimeout(() => {
       loader.style.display = "none";
       initHeroAnimations();
-    }, 400);
+    }, 200);
   };
 
-  setTimeout(finishLoader, 150);
+  setTimeout(finishLoader, 0);
 };
 
 // 3. Hero Animations
@@ -114,7 +114,7 @@ const initHeroAnimations = () => {
     window.gsap.to(nav, {
       y: 0,
       opacity: 1,
-      duration: 1,
+      duration: 0.45,
       ease: "power2.out",
     });
   }
@@ -122,16 +122,16 @@ const initHeroAnimations = () => {
   window.gsap.to(titles, {
     y: 0,
     opacity: 1,
-    duration: 1.5,
-    stagger: 0.2,
+    duration: 0.65,
+    stagger: 0.08,
     ease: "power4.out",
   });
 
   window.gsap.from(".hero-bottom, .page-hero p", {
     opacity: 0,
     y: 20,
-    duration: 1,
-    delay: 0.8,
+    duration: 0.45,
+    delay: 0.1,
     ease: "power2.out",
   });
 };

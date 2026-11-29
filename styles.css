@@ -75,7 +75,7 @@ body::before {
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  animation: loader-failsafe-hide 0.4s ease 0.9s forwards;
+  animation: loader-failsafe-hide 0.25s ease 0.2s forwards;
 }
 .loader-icon {
   width: 80px;
@@ -265,7 +265,7 @@ details[open] summary ~ * {
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
   opacity: 0;
   transform: translateY(-20px);
-  animation: boot-failsafe-reveal 0.8s ease 5.1s forwards;
+  animation: boot-failsafe-reveal 0.45s ease 0.05s forwards;
 }
 .desktop-nav {
   color: var(--text-main);
@@ -606,7 +606,7 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   letter-spacing: -0.02em;
   color: var(--text-main);
   transform: translateY(100%); /* For GSAP reveal */
-  animation: boot-failsafe-reveal 0.8s ease 5.2s forwards;
+  animation: boot-failsafe-reveal 0.45s ease 0.1s forwards;
 }
 .hero-title.indent {
   margin-left: 15vw;
@@ -630,7 +630,7 @@ body.dark-mode .dropdown-content a:hover .service-nav-icon {
   text-transform: none;
   font-size: 1.1rem;
   opacity: 0.9;
-  animation: boot-failsafe-reveal 0.8s ease 5.3s forwards;
+  animation: boot-failsafe-reveal 0.45s ease 0.15s forwards;
 }
 
 /* Marquee */
@@ -1542,10 +1542,10 @@ body.dark-mode .hover-card:hover {
   margin-bottom: 2rem;
   transform: translateY(50px);
   opacity: 0;
-  animation: boot-failsafe-reveal 0.8s ease 5.2s forwards;
+  animation: boot-failsafe-reveal 0.45s ease 0.1s forwards;
 }
 .page-hero p {
-  animation: boot-failsafe-reveal 0.8s ease 5.3s forwards;
+  animation: boot-failsafe-reveal 0.45s ease 0.15s forwards;
 }
 .tourism-journey-cta h2,
 .tourism-journey-cta p,
