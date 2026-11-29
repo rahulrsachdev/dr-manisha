@@ -21,6 +21,14 @@ const copyLegacyScripts = () => {
   };
 };
 
+const skinTreatmentNavLinks = `
+            <a href="services.html#pigmentation-treatment"><i data-lucide="sparkles" class="service-nav-icon" aria-hidden="true"></i> Pigmentation Treatment</a>
+            <a href="services.html#acne-scar-care"><i data-lucide="scan-face" class="service-nav-icon" aria-hidden="true"></i> Acne &amp; Scar Care</a>
+            <a href="services.html#laser-hair-reduction"><i data-lucide="scan-line" class="service-nav-icon" aria-hidden="true"></i> Laser Hair Reduction</a>
+            <a href="services.html#glutathione-iv-drip"><i data-lucide="droplet" class="service-nav-icon" aria-hidden="true"></i> Glutathione IV Drip</a>
+            <a href="services.html#chemical-peels"><i data-lucide="flask-conical" class="service-nav-icon" aria-hidden="true"></i> Chemical Peels</a>
+            <a href="services.html#bridal-skin-packages"><i data-lucide="sparkles" class="service-nav-icon" aria-hidden="true"></i> Bridal Skin Packages</a>`;
+
 const addSiteWideBookingCta = () => ({
   name: 'site-wide-booking-cta',
   transformIndexHtml: {
@@ -36,6 +44,16 @@ const addSiteWideBookingCta = () => ({
 
       if (updatedNav === nav[0]) {
         throw new Error('Could not find the Contact link in the site navigation.');
+      }
+
+      const navWithSkinTreatments = updatedNav.replace(
+        /(<div class="dropdown-content">)([\s\S]*?)(<\/div>)/i,
+        (_match, openingTag, links, closingTag) =>
+          `${openingTag}${links}${skinTreatmentNavLinks}\n          ${closingTag}`,
+      );
+
+      if (navWithSkinTreatments === updatedNav) {
+        throw new Error('Could not add skin treatments to the Services dropdown.');
       }
 
       if (!/<\/body>/i.test(html)) {
@@ -56,7 +74,9 @@ const addSiteWideBookingCta = () => ({
   </a>
 </body>`;
 
-      return html.replace(nav[0], updatedNav).replace(/<\/body>/i, bookingCta);
+return html
+  .replace(nav[0], navWithSkinTreatments)
+  .replace(/<\/body>/i, bookingCta);
     },
   },
 });
