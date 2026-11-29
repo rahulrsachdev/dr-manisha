@@ -75,7 +75,7 @@ body::before {
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  animation: loader-failsafe-hide 0.8s ease 5s forwards;
+  animation: loader-failsafe-hide 0.4s ease 0.9s forwards;
 }
 .loader-icon {
   width: 80px;
@@ -92,7 +92,7 @@ body::before {
   stroke-linejoin: round;
   stroke-dasharray: 300;
   stroke-dashoffset: 300;
-  animation: drawTooth 2s ease-in-out forwards;
+  animation: drawTooth 0.65s ease-in-out forwards;
 }
 @keyframes drawTooth {
   to {
@@ -107,7 +107,7 @@ body::before {
   font-size: 0.8rem;
   margin-top: 1rem;
   opacity: 0;
-  animation: fadeIn 0.5s ease-in-out 1s forwards;
+  animation: fadeIn 0.3s ease-in-out 0.2s forwards;
 }
 @keyframes loader-failsafe-hide {
   to {

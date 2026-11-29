@@ -81,6 +81,70 @@ return html
   },
 });
 
+const optimizePageLoading = () => ({
+  name: 'optimize-page-loading',
+  transformIndexHtml: {
+    order: 'post' as const,
+    handler(html: string) {
+      const preconnectHints = `
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com" crossorigin>`;
+
+      return html
+        .replace(
+          /<script\b(?=[^>]*\bsrc=["'][^"']*\/three(?:\.min)?\.js["'])[^>]*>\s*<\/script>/gi,
+          '',
+        )
+        .replace(
+          /<script\b[^>]*\bsrc=["'][^"']+["'][^>]*>/gi,
+          (tag) =>
+            /\b(?:async|defer)\b/i.test(tag) ||
+            /\btype=["']module["']/i.test(tag)
+              ? tag
+              : tag.replace(/<script\b/i, '<script defer'),
+        )
+        .replace(/<img\b[^>]*>/gi, (tag) => {
+          const isLogo = /\bclass=["'][^"']*\blogo\b[^"']*["']/i.test(tag);
+          const isContactImage =
+            /\bclass=["'][^"']*\bcontact-clinic-image\b[^"']*["']/i.test(tag);
+          const isPriorityImage =
+            /\bclass=["'][^"']*\b(?:contact-clinic-image|service-page-icon)\b[^"']*["']/i.test(
+              tag,
+            );
+          let optimizedTag = tag;
+
+          if (!/\bloading\s*=/i.test(optimizedTag)) {
+            optimizedTag = optimizedTag.replace(
+              /<img\b/i,
+              `<img loading="${isPriorityImage ? 'eager' : 'lazy'}"`,
+            );
+          }
+          if (!/\bdecoding\s*=/i.test(optimizedTag)) {
+            optimizedTag = optimizedTag.replace(
+              /<img\b/i,
+              '<img decoding="async"',
+            );
+          }
+          if (isContactImage && !/\bfetchpriority\s*=/i.test(optimizedTag)) {
+            optimizedTag = optimizedTag.replace(
+              /<img\b/i,
+              '<img fetchpriority="high"',
+            );
+          }
+          if (isLogo) {
+            optimizedTag = optimizedTag.replace(
+              /\sloading="lazy"/i,
+              ' loading="eager"',
+            );
+          }
+
+          return optimizedTag;
+        })
+        .replace(/<\/head>/i, `${preconnectHints}\n  </head>`);
+    },
+  },
+});
+
 export default defineConfig(({mode}) => {
   const env = loadEnv(mode, '.', '');
   const htmlEntries = Object.fromEntries(
@@ -91,7 +155,13 @@ export default defineConfig(({mode}) => {
   );
 
   return {
-    plugins: [react(), tailwindcss(), addSiteWideBookingCta(), copyLegacyScripts()],
+    plugins: [
+      react(),
+      tailwindcss(),
+      addSiteWideBookingCta(),
+      optimizePageLoading(),
+      copyLegacyScripts(),
+    ],
     define: {
       'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY),
     },

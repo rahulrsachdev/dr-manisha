@@ -67,7 +67,7 @@ const initLoader = () => {
     if (hasGSAP()) {
       window.gsap.to(loader, {
         yPercent: -100,
-        duration: 1.2,
+        duration: 0.6,
         ease: "power4.inOut",
         onComplete: () => {
           loader.style.display = "none";
@@ -79,14 +79,14 @@ const initLoader = () => {
 
     // Fallback for production/CDN failures: never trap the page behind the loader.
     loader.style.transform = "translateY(-100%)";
-    loader.style.transition = "transform 0.8s ease";
+    loader.style.transition = "transform 0.4s ease";
     setTimeout(() => {
       loader.style.display = "none";
       initHeroAnimations();
-    }, 800);
+    }, 400);
   };
 
-  setTimeout(finishLoader, 1200);
+  setTimeout(finishLoader, 150);
 };
 
 // 3. Hero Animations
