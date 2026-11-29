@@ -19,7 +19,7 @@ const initFooterCredit = () => {
       const meta = document.createElement("div");
       meta.className = "footer-meta";
       meta.innerHTML =
-        '<a href="privacy-policy.html">Privacy Policy</a><span>&copy; 2026 Dr Manisha\'s Dental</span>';
+        '<a href="privacy-policy.html">Privacy Policy</a><span>&copy; 2026 Dr. Manisha\'s Multispeciality Dental Clinic</span>';
       footer.appendChild(meta);
     }
 
