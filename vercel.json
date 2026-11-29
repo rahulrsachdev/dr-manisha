@@ -3,6 +3,26 @@
     {
       "source": "/pigmentation-treatment",
       "destination": "/pigmentation-treatment.html"
+    },
+    {
+      "source": "/acne-scar-treatment",
+      "destination": "/acne-scar-treatment.html"
+    },
+    {
+      "source": "/chemical-peels",
+      "destination": "/chemical-peels.html"
+    },
+    {
+      "source": "/laser-hair-reduction",
+      "destination": "/laser-hair-reduction.html"
+    },
+    {
+      "source": "/glutathione-iv-drip",
+      "destination": "/glutathione-iv-drip.html"
+    },
+    {
+      "source": "/bridal-skin-packages",
+      "destination": "/bridal-skin-packages.html"
     }
   ]
 }
