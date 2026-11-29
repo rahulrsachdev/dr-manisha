@@ -31,7 +31,7 @@ const addSiteWideBookingCta = () => ({
 
       const updatedNav = nav[0].replace(
         /(<a\b(?=[^>]*\bhref=["']contact\.html["'])(?=[^>]*\bclass=["'][^"']*\bdesktop-link\b[^"']*["'])[^>]*>)[\s\S]*?<\/a\s*>/i,
-        '$1Book Appointment</a>',
+        '$1Contact</a>',
       );
 
       if (updatedNav === nav[0]) {
