@@ -21,6 +21,46 @@ const copyLegacyScripts = () => {
   };
 };
 
+const addSiteWideBookingCta = () => ({
+  name: 'site-wide-booking-cta',
+  transformIndexHtml: {
+    order: 'pre' as const,
+    handler(html: string) {
+      const nav = html.match(/<nav\b[\s\S]*?<\/nav>/i);
+      if (!nav) return html;
+
+      const updatedNav = nav[0].replace(
+        /(<a\b(?=[^>]*\bhref=["']contact\.html["'])(?=[^>]*\bclass=["'][^"']*\bdesktop-link\b[^"']*["'])[^>]*>)[\s\S]*?<\/a\s*>/i,
+        '$1Book Appointment</a>',
+      );
+
+      if (updatedNav === nav[0]) {
+        throw new Error('Could not find the Contact link in the site navigation.');
+      }
+
+      if (!/<\/body>/i.test(html)) {
+        throw new Error('Could not add the WhatsApp booking CTA: missing body element.');
+      }
+
+      const bookingCta = `  <a
+    class="whatsapp-booking-cta"
+    href="https://wa.me/918208480710?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Book your appointment on WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.03 2C6.62 2 2.2 6.4 2.2 11.82c0 1.74.45 3.43 1.31 4.93L2 22l5.4-1.49a9.86 9.86 0 0 0 4.63 1.18h.01c5.41 0 9.83-4.4 9.83-9.82a9.74 9.74 0 0 0-2.82-6.96Zm-7.02 15.12h-.01a8.17 8.17 0 0 1-4.16-1.14l-.3-.18-3.2.88.86-3.12-.2-.32a8.15 8.15 0 0 1-1.26-4.33c0-4.5 3.68-8.16 8.22-8.16 2.2 0 4.27.85 5.82 2.4a8.1 8.1 0 0 1 2.4 5.77c0 4.5-3.68 8.17-8.17 8.17Zm4.48-6.12c-.25-.13-1.47-.72-1.7-.8-.23-.08-.39-.13-.56.12-.16.24-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.13-1.04-.38-1.98-1.22-.73-.64-1.22-1.43-1.37-1.67-.14-.24-.02-.37.11-.49.12-.12.25-.3.37-.45.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.07-.13-.56-1.35-.77-1.85-.2-.48-.41-.41-.56-.41h-.48c-.17 0-.43.06-.66.31-.23.24-.86.84-.86 2.04 0 1.2.88 2.36 1 2.52.12.16 1.72 2.63 4.16 3.69.58.25 1.03.4 1.38.51.58.18 1.1.15 1.52.09.46-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z" />
+    </svg>
+    <span>Book your appointment</span>
+  </a>
+</body>`;
+
+      return html.replace(nav[0], updatedNav).replace(/<\/body>/i, bookingCta);
+    },
+  },
+});
+
 export default defineConfig(({mode}) => {
   const env = loadEnv(mode, '.', '');
   const htmlEntries = Object.fromEntries(
@@ -31,7 +71,7 @@ export default defineConfig(({mode}) => {
   );
 
   return {
-    plugins: [react(), tailwindcss(), copyLegacyScripts()],
+    plugins: [react(), tailwindcss(), addSiteWideBookingCta(), copyLegacyScripts()],
     define: {
       'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY),
     },
