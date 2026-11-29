@@ -2267,6 +2267,27 @@ body.dark-mode .dropdown-content {
     display: block !important;
     animation: icon-float-side-mobile 6s ease-in-out infinite !important;
   }
+
+  body.tourism-page .page-hero {
+    padding: 4rem 0 2.4rem !important;
+  }
+
+  body.tourism-page .page-hero .container {
+    padding-left: 1.25rem !important;
+    padding-right: 1.25rem !important;
+  }
+
+  body.tourism-page .page-hero h1 {
+    max-width: 100% !important;
+  }
+
+  body.tourism-page .page-hero div[style*="font-size: 1.2rem"] {
+    max-width: 100% !important;
+  }
+
+  body.tourism-page .page-hero > .animate-icon-float {
+    top: 8% !important;
+  }
 }
 
 .whatsapp-booking-cta {
